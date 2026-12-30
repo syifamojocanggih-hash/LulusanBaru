@@ -1,0 +1,721 @@
+mimpi,pola,hari,uang,utang,energi,kesehatan,fisik,stres,lelah_menumpuk,keahlian_utama,shift_mimpi,tahap_usaha,relasi_mentor,pemasukan,pengeluaran,aksi
+warung,seimbang,1,530000,0,100.0,81.0,30.0,10.0,0,10,1,0,12,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,2,560000,0,100.0,82.0,30.0,10.0,0,11,2,0,14,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,3,590000,0,100.0,83.0,30.0,10.0,0,12,3,0,16,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,4,545000,0,100.0,84.0,30.0,10.0,0,14,4,0,18,70000,115000,Shift 1 (Rp70k) | Kursus (Rp75k)
+warung,seimbang,5,625000,0,100.0,85.0,30.0,10.0,0,14,5,0,20,120000,40000,Shift 1 (Rp70k) | Job Dadakan (+Rp50k)
+warung,seimbang,6,590000,0,100.0,86.0,33.0,0.0,0,14,5,0,22,0,35000,Olahraga | Istirahat/Hobi
+warung,seimbang,7,620000,0,100.0,87.0,33.0,0.0,0,15,6,0,24,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,8,575000,0,100.0,88.0,33.0,0.0,0,17,7,0,26,70000,115000,Shift 1 (Rp70k) | Kursus (Rp75k)
+warung,seimbang,9,605000,0,100.0,89.0,33.0,0.0,0,18,8,0,28,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,10,685000,0,100.0,90.0,33.0,0.0,0,18,9,0,30,120000,40000,Shift 1 (Rp70k) | Job Dadakan (+Rp50k)
+warung,seimbang,11,715000,0,100.0,91.0,33.0,0.0,0,19,10,0,32,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,12,605000,0,100.0,92.0,33.0,0.0,0,21,10,0,34,0,110000,Kursus (Rp75k)
+warung,seimbang,13,635000,0,100.0,93.0,31.0,0.0,0,22,11,0,36,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,14,665000,0,100.0,94.0,31.0,0.0,0,23,12,0,38,70000,40000,Shift 1 (Rp70k) | Latihan Mandiri
+warung,seimbang,15,645000,0,100.0,95.0,31.0,0.0,0,24,13,0,40,120000,140000,Shift 1 (Rp70k) | Job Dadakan (+Rp50k) | Kirim Uang ke Rumah (Rp100k)
+warung,seimbang,16,260000,0,100.0,96.0,31.0,0.0,0,25,14,1,42,100000,485000,Ujian Tingkat Dasar (Rp100k) | Bangun Usaha Tahap 1 (Rp270k) | Shift 1 (Rp100k) | Kursus (Rp75k)
+warung,seimbang,17,320000,0,100.0,97.0,31.0,0.0,0,26,15,1,44,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,18,285000,0,100.0,98.0,34.0,0.0,0,26,15,1,46,0,35000,Olahraga | Istirahat/Hobi
+warung,seimbang,19,345000,0,100.0,99.0,34.0,0.0,0,26,16,1,48,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,20,330000,0,100.0,100.0,34.0,0.0,0,27,17,1,50,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+warung,seimbang,21,390000,0,100.0,100.0,34.0,0.0,0,28,18,1,52,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,22,450000,0,100.0,100.0,34.0,0.0,0,28,19,1,54,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,23,510000,0,100.0,100.0,34.0,0.0,0,29,20,1,56,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,24,400000,0,100.0,100.0,34.0,0.0,0,30,20,1,58,0,110000,Kursus (Rp75k)
+warung,seimbang,25,510000,0,100.0,100.0,32.0,0.0,0,30,21,1,60,150000,40000,Shift 1 (Rp100k) | Job Dadakan (+Rp50k)
+warung,seimbang,26,210000,0,100.0,100.0,32.0,0.0,0,31,22,2,60,100000,400000,Bangun Usaha Tahap 2 (Rp360k) | Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,27,270000,0,100.0,100.0,32.0,0.0,0,31,23,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,28,255000,0,100.0,100.0,32.0,0.0,0,32,24,2,60,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+warung,seimbang,29,315000,0,100.0,100.0,32.0,0.0,0,33,25,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,30,-70000,0,100.0,100.0,35.0,0.0,0,33,25,2,60,0,385000,Olahraga | Istirahat/Hobi | Pindah Kamar Bersama (Rp350k)
+warung,seimbang,31,5000,0,100.0,99.0,35.0,0.0,0,33,26,2,60,100000,25000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,32,65000,0,100.0,100.0,35.0,0.0,0,34,27,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,33,125000,0,100.0,100.0,35.0,0.0,0,34,28,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,34,185000,0,100.0,100.0,35.0,0.0,0,35,29,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,35,295000,0,100.0,100.0,35.0,0.0,0,35,30,2,60,150000,40000,Shift 1 (Rp100k) | Job Dadakan (+Rp50k)
+warung,seimbang,36,185000,0,100.0,100.0,35.0,0.0,0,36,30,2,60,0,110000,Kursus (Rp75k)
+warung,seimbang,37,245000,0,100.0,100.0,33.0,0.0,0,37,31,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,38,305000,0,100.0,100.0,33.0,0.0,0,37,32,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,39,365000,0,100.0,100.0,33.0,0.0,0,38,33,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,40,200000,0,96.0,100.0,33.0,0.0,0,39,34,2,60,100000,265000,Shift 1 (Rp100k) | Kursus (Rp75k) | Bantu Obat Ibu (Rp150k)
+warung,seimbang,41,260000,0,96.9,100.0,33.0,0.0,0,39,35,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,42,225000,0,100.0,100.0,36.0,0.0,0,39,35,2,60,0,35000,Olahraga | Istirahat/Hobi
+warung,seimbang,43,285000,0,100.0,100.0,36.0,0.0,0,40,36,2,60,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+warung,seimbang,44,395000,0,100.0,100.0,36.0,0.0,0,40,37,2,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,45,285000,0,100.0,100.0,36.0,0.0,0,40,38,3,60,200000,310000,Bangun Usaha Tahap 3 (Rp270k) | Shift 1 (Rp150k) | Job Dadakan (+Rp50k)
+warung,seimbang,46,395000,0,100.0,100.0,36.0,0.0,0,41,39,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,47,505000,0,100.0,100.0,36.0,0.0,0,41,40,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,48,470000,0,100.0,100.0,39.0,0.0,0,41,40,3,60,0,35000,Olahraga | Istirahat/Hobi
+warung,seimbang,49,580000,0,100.0,100.0,39.0,0.0,0,41,41,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,50,740000,0,100.0,100.0,39.0,0.0,0,42,42,3,60,200000,40000,Shift 1 (Rp150k) | Job Dadakan (+Rp50k)
+warung,seimbang,51,850000,0,100.0,100.0,39.0,0.0,0,42,43,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,52,960000,0,100.0,100.0,39.0,0.0,0,42,44,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,53,1070000,0,100.0,100.0,39.0,0.0,0,43,45,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,54,1035000,0,100.0,100.0,42.0,0.0,0,43,45,3,60,0,35000,Olahraga | Istirahat/Hobi
+warung,seimbang,55,1195000,0,100.0,100.0,42.0,0.0,0,43,46,3,60,200000,40000,Shift 1 (Rp150k) | Job Dadakan (+Rp50k)
+warung,seimbang,56,1305000,0,100.0,100.0,42.0,0.0,0,43,47,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,57,1415000,0,100.0,100.0,42.0,0.0,0,44,48,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,58,1525000,0,100.0,100.0,42.0,0.0,0,44,49,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,59,1635000,0,100.0,100.0,42.0,0.0,0,44,50,3,60,150000,40000,Shift 1 (Rp150k) | Santai
+warung,seimbang,60,1600000,0,100.0,100.0,45.0,0.0,0,44,50,3,60,0,35000,Olahraga | Istirahat/Hobi
+warung,rajin_2shift,1,545000,0,100.0,79.0,30.0,10.0,0,10,1,0,10,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,2,590000,0,100.0,78.0,30.0,10.0,0,11,2,0,12,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,3,635000,0,100.0,77.0,30.0,10.0,0,11,3,0,12,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,4,750000,0,77.7,76.0,30.0,22.0,1,12,5,0,14,140000,25000,Shift 1 (Rp70k) | Shift 2 (Rp70k)
+warung,rajin_2shift,5,795000,0,100.0,75.0,30.0,22.0,0,13,6,0,14,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,6,910000,0,77.7,74.0,30.0,40.0,1,13,8,0,16,140000,25000,Shift 1 (Rp70k) | Shift 2 (Rp70k)
+warung,rajin_2shift,7,955000,0,100.0,73.0,28.0,46.0,0,14,9,0,16,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,8,1070000,0,62.0,70.0,28.0,64.0,1,15,11,0,18,140000,25000,Shift 1 (Rp70k) | Shift 2 (Rp70k)
+warung,rajin_2shift,9,1115000,0,82.2,67.0,28.0,70.0,0,15,12,0,18,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,10,1160000,0,87.4,61.0,28.0,76.0,0,15,13,0,20,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,11,1275000,0,34.4,55.0,28.0,94.0,1,16,15,0,20,140000,25000,Shift 1 (Rp70k) | Shift 2 (Rp70k)
+warung,rajin_2shift,12,1255000,0,74.4,49.0,28.0,94.0,0,16,15,0,22,0,20000,
+warung,rajin_2shift,13,1300000,0,79.6,43.0,28.0,94.0,0,16,16,0,22,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,14,1345000,0,69.8,37.0,26.0,94.0,0,16,17,0,24,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,15,1290000,0,59.7,31.0,26.0,89.0,0,17,18,0,24,70000,125000,Shift 1 (Rp70k) | Kirim Uang ke Rumah (Rp100k)
+warung,rajin_2shift,16,1335000,0,49.6,25.0,26.0,89.0,0,17,19,0,26,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,17,1380000,0,39.5,19.0,26.0,89.0,0,17,20,0,26,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,18,1275000,0,29.4,13.0,26.0,95.0,0,18,21,0,28,70000,175000,"Shift 1 (Rp70k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+warung,rajin_2shift,19,1275000,0,54.4,21.0,26.0,90.0,0,18,21,0,28,0,0,Pemulihan Sakit
+warung,rajin_2shift,20,1320000,0,44.3,15.0,26.0,90.0,0,18,22,0,30,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,21,1365000,0,34.2,9.0,26.0,90.0,0,18,23,0,30,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,22,1345000,0,59.2,3.0,24.0,90.0,0,18,23,0,32,0,20000,
+warung,rajin_2shift,23,1390000,750000,63.8,40.0,24.0,90.0,0,19,24,0,32,70000,25000,Shift 1 (Rp70k) | RAWAT INAP 5 Hari (Utang Rp750k)
+warung,rajin_2shift,24,1390000,750000,100.0,48.0,24.0,85.0,0,19,24,0,32,0,0,Pemulihan Sakit
+warung,rajin_2shift,25,1390000,750000,100.0,56.0,24.0,80.0,0,19,24,0,32,0,0,Pemulihan Sakit
+warung,rajin_2shift,26,1390000,750000,100.0,64.0,24.0,75.0,0,19,24,0,32,0,0,Pemulihan Sakit
+warung,rajin_2shift,27,1390000,750000,100.0,72.0,24.0,70.0,0,19,24,0,32,0,0,Pemulihan Sakit
+warung,rajin_2shift,28,1390000,750000,100.0,80.0,24.0,65.0,0,19,24,0,32,0,0,Pemulihan Sakit
+warung,rajin_2shift,29,1505000,750000,45.5,74.0,24.0,77.0,1,19,26,0,32,140000,25000,Shift 1 (Rp70k) | Shift 2 (Rp70k)
+warung,rajin_2shift,30,950000,750000,50.1,68.0,24.0,77.0,0,19,27,0,34,70000,625000,Shift 1 (Rp70k) | Bayar Kos (Rp600k)
+warung,rajin_2shift,31,995000,750000,54.7,62.0,24.0,77.0,0,20,28,0,34,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,32,1040000,750000,59.3,56.0,24.0,77.0,0,20,29,0,36,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,33,1085000,750000,63.9,50.0,24.0,77.0,0,20,30,0,36,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,34,1130000,750000,68.5,44.0,22.0,83.0,0,20,31,0,38,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,35,1025000,750000,57.8,38.0,22.0,89.0,0,21,32,0,38,70000,175000,"Shift 1 (Rp70k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+warung,rajin_2shift,36,1025000,750000,97.8,46.0,22.0,84.0,0,21,32,0,38,0,0,Pemulihan Sakit
+warung,rajin_2shift,37,1140000,750000,42.5,40.0,22.0,96.0,1,21,34,0,38,140000,25000,Shift 1 (Rp70k) | Shift 2 (Rp70k)
+warung,rajin_2shift,38,1185000,750000,31.8,34.0,22.0,96.0,0,22,35,0,40,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,39,1165000,750000,56.8,28.0,22.0,96.0,0,22,35,0,40,0,20000,
+warung,rajin_2shift,40,1060000,750000,46.1,22.0,22.0,96.0,0,22,36,0,42,70000,175000,Shift 1 (Rp70k) | Bantu Obat Ibu (Rp150k)
+warung,rajin_2shift,41,1105000,750000,35.4,16.0,22.0,96.0,0,22,37,0,42,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,42,935000,750000,60.4,10.0,20.0,96.0,0,22,37,0,44,0,170000,"Sakit + Berobat Klinik (Rp150k, 1 hari)"
+warung,rajin_2shift,43,935000,750000,85.4,18.0,20.0,91.0,0,22,37,0,44,0,0,Pemulihan Sakit
+warung,rajin_2shift,44,980000,750000,74.4,12.0,20.0,91.0,0,22,38,0,46,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,45,1025000,750000,63.4,6.0,20.0,91.0,0,23,39,0,46,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,46,1070000,1500000,67.4,40.0,20.0,91.0,0,23,40,0,48,70000,25000,Shift 1 (Rp70k) | RAWAT INAP 5 Hari (Utang Rp750k)
+warung,rajin_2shift,47,1070000,1500000,100.0,48.0,20.0,86.0,0,23,40,0,48,0,0,Pemulihan Sakit
+warung,rajin_2shift,48,1070000,1500000,100.0,56.0,20.0,81.0,0,23,40,0,48,0,0,Pemulihan Sakit
+warung,rajin_2shift,49,1070000,1500000,100.0,64.0,20.0,76.0,0,23,40,0,48,0,0,Pemulihan Sakit
+warung,rajin_2shift,50,1070000,1500000,100.0,72.0,20.0,71.0,0,23,40,0,48,0,0,Pemulihan Sakit
+warung,rajin_2shift,51,1070000,1500000,100.0,80.0,20.0,66.0,0,23,40,0,48,0,0,Pemulihan Sakit
+warung,rajin_2shift,52,1185000,1500000,44.0,74.0,20.0,78.0,1,23,42,0,50,140000,25000,Shift 1 (Rp70k) | Shift 2 (Rp70k)
+warung,rajin_2shift,53,1230000,1500000,48.0,68.0,20.0,78.0,0,24,43,0,50,70000,25000,Shift 1 (Rp70k)
+warung,rajin_2shift,54,935000,1500000,52.0,62.0,20.0,78.0,0,25,44,1,52,100000,395000,Ujian Tingkat Dasar (Rp100k) | Bangun Usaha Tahap 1 (Rp270k) | Shift 1 (Rp100k)
+warung,rajin_2shift,55,1010000,1500000,56.0,56.0,18.0,78.0,0,25,45,1,52,100000,25000,Shift 1 (Rp100k)
+warung,rajin_2shift,56,1085000,1500000,59.7,50.0,18.0,78.0,0,25,46,1,54,100000,25000,Shift 1 (Rp100k)
+warung,rajin_2shift,57,1160000,1500000,63.4,44.0,18.0,84.0,0,25,47,1,54,100000,25000,Shift 1 (Rp100k)
+warung,rajin_2shift,58,1235000,1500000,52.1,38.0,18.0,90.0,0,25,48,1,56,100000,25000,Shift 1 (Rp100k)
+warung,rajin_2shift,59,1160000,1500000,40.8,32.0,18.0,96.0,0,26,49,1,56,100000,175000,"Shift 1 (Rp100k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+warung,rajin_2shift,60,1160000,1500000,80.8,40.0,18.0,91.0,0,26,49,1,56,0,0,Pemulihan Sakit
+warung,santai,1,530000,0,100.0,81.0,30.0,2.0,0,10,1,0,12,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,2,560000,0,100.0,82.0,30.0,0.0,0,11,2,0,14,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,3,525000,0,100.0,83.0,30.0,0.0,0,11,2,0,16,0,35000,Santai/Memancing
+warung,santai,4,555000,0,100.0,84.0,30.0,0.0,0,11,3,0,18,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,5,585000,0,100.0,85.0,30.0,0.0,0,12,4,0,20,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,6,550000,0,100.0,86.0,30.0,0.0,0,12,4,0,22,0,35000,Santai/Memancing
+warung,santai,7,580000,0,100.0,87.0,28.0,0.0,0,13,5,0,24,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,8,535000,0,100.0,88.0,28.0,0.0,0,14,6,0,26,70000,115000,Shift 1 (Rp70k) | Kursus (Rp75k)
+warung,santai,9,500000,0,100.0,89.0,28.0,0.0,0,14,6,0,28,0,35000,Santai/Memancing
+warung,santai,10,530000,0,100.0,90.0,28.0,0.0,0,15,7,0,30,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,11,560000,0,100.0,91.0,28.0,0.0,0,15,8,0,32,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,12,525000,0,100.0,92.0,28.0,0.0,0,15,8,0,34,0,35000,Santai/Memancing
+warung,santai,13,555000,0,100.0,93.0,28.0,0.0,0,16,9,0,36,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,14,585000,0,100.0,94.0,26.0,0.0,0,17,10,0,38,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,15,450000,0,100.0,95.0,26.0,0.0,0,17,10,0,40,0,135000,Santai/Memancing | Kirim Uang ke Rumah (Rp100k)
+warung,santai,16,405000,0,100.0,96.0,26.0,0.0,0,18,11,0,42,70000,115000,Shift 1 (Rp70k) | Kursus (Rp75k)
+warung,santai,17,435000,0,100.0,97.0,26.0,0.0,0,18,12,0,44,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,18,400000,0,100.0,98.0,26.0,0.0,0,18,12,0,46,0,35000,Santai/Memancing
+warung,santai,19,430000,0,100.0,99.0,26.0,0.0,0,19,13,0,48,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,20,460000,0,100.0,100.0,26.0,0.0,0,19,14,0,50,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,21,425000,0,100.0,100.0,24.0,0.0,0,19,14,0,52,0,35000,Santai/Memancing
+warung,santai,22,455000,0,100.0,100.0,24.0,0.0,0,20,15,0,54,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,23,485000,0,100.0,100.0,24.0,0.0,0,21,16,0,56,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,24,375000,0,100.0,100.0,24.0,0.0,0,23,16,0,58,0,110000,Kursus (Rp75k)
+warung,santai,25,405000,0,100.0,100.0,24.0,0.0,0,23,17,0,60,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,26,435000,0,100.0,100.0,24.0,0.0,0,24,18,0,60,70000,40000,Shift 1 (Rp70k) | Santai/Memancing
+warung,santai,27,300000,0,100.0,100.0,24.0,0.0,0,25,18,0,60,0,135000,Ujian Tingkat Dasar (Rp100k) | Santai/Memancing
+warung,santai,28,360000,0,100.0,100.0,22.0,0.0,0,25,19,0,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,29,420000,0,100.0,100.0,22.0,0.0,0,25,20,0,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,30,-235000,0,100.0,100.0,22.0,0.0,0,25,20,1,60,0,655000,Bangun Usaha Tahap 1 (Rp270k) | Santai/Memancing | Pindah Kamar Bersama (Rp350k)
+warung,santai,31,-160000,0,100.0,99.0,22.0,0.0,0,26,21,1,60,100000,25000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,32,-85000,0,100.0,98.0,22.0,0.0,0,26,22,1,60,100000,25000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,33,-105000,0,100.0,97.0,22.0,0.0,0,26,22,1,60,0,20000,Santai/Memancing
+warung,santai,34,-30000,0,100.0,96.0,22.0,0.0,0,26,23,1,60,100000,25000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,35,30000,0,100.0,97.0,20.0,0.0,0,27,24,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,36,10000,0,100.0,96.0,20.0,0.0,0,27,24,1,60,0,20000,Santai/Memancing
+warung,santai,37,70000,0,100.0,97.0,20.0,0.0,0,27,25,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,38,130000,0,100.0,98.0,20.0,0.0,0,27,26,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,39,95000,0,100.0,99.0,20.0,0.0,0,27,26,1,60,0,35000,Santai/Memancing
+warung,santai,40,80000,0,94.0,100.0,20.0,10.0,0,28,27,1,60,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k) | Jujur Belum Bisa Kirim Obat Ibu
+warung,santai,41,140000,0,100.0,100.0,20.0,2.0,0,28,28,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,42,105000,0,100.0,100.0,18.0,0.0,0,28,28,1,60,0,35000,Santai/Memancing
+warung,santai,43,165000,0,100.0,100.0,18.0,0.0,0,29,29,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,44,225000,0,100.0,100.0,18.0,0.0,0,29,30,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,45,190000,0,100.0,100.0,18.0,0.0,0,29,30,1,60,0,35000,Santai/Memancing
+warung,santai,46,250000,0,100.0,100.0,18.0,0.0,0,29,31,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,47,310000,0,100.0,100.0,18.0,0.0,0,30,32,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,48,200000,0,100.0,100.0,18.0,0.0,0,31,32,1,60,0,110000,Kursus (Rp75k)
+warung,santai,49,260000,0,100.0,100.0,16.0,0.0,0,31,33,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,50,320000,0,100.0,100.0,16.0,0.0,0,31,34,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,51,285000,0,100.0,100.0,16.0,0.0,0,31,34,1,60,0,35000,Santai/Memancing
+warung,santai,52,345000,0,100.0,100.0,16.0,0.0,0,32,35,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,53,405000,0,100.0,100.0,16.0,0.0,0,32,36,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,54,370000,0,100.0,100.0,16.0,0.0,0,32,36,1,60,0,35000,Santai/Memancing
+warung,santai,55,430000,0,100.0,100.0,16.0,0.0,0,32,37,1,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,56,130000,0,100.0,100.0,14.0,0.0,0,33,38,2,60,100000,400000,Bangun Usaha Tahap 2 (Rp360k) | Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,57,95000,0,100.0,100.0,14.0,0.0,0,33,38,2,60,0,35000,Santai/Memancing
+warung,santai,58,155000,0,100.0,100.0,14.0,0.0,0,33,39,2,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,59,215000,0,100.0,100.0,14.0,0.0,0,33,40,2,60,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+warung,santai,60,180000,0,100.0,100.0,14.0,0.0,0,33,40,2,60,0,35000,Santai/Memancing
+bengkel,seimbang,1,525000,0,100.0,81.0,30.0,10.0,0,10,1,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,2,550000,0,100.0,82.0,30.0,10.0,0,11,2,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,3,575000,0,100.0,83.0,30.0,10.0,0,12,3,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,4,525000,0,100.0,84.0,30.0,10.0,0,13,4,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+bengkel,seimbang,5,600000,0,100.0,85.0,30.0,10.0,0,13,5,0,10,115000,40000,Shift 1 (Rp65k) | Job Dadakan (+Rp50k)
+bengkel,seimbang,6,565000,0,100.0,86.0,33.0,0.0,0,13,5,0,10,0,35000,Olahraga | Istirahat/Hobi
+bengkel,seimbang,7,590000,0,100.0,87.0,33.0,0.0,0,14,6,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,8,540000,0,100.0,88.0,33.0,0.0,0,15,7,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+bengkel,seimbang,9,565000,0,100.0,89.0,33.0,0.0,0,16,8,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,10,640000,0,100.0,90.0,33.0,0.0,0,17,9,0,10,115000,40000,Shift 1 (Rp65k) | Job Dadakan (+Rp50k)
+bengkel,seimbang,11,665000,0,100.0,91.0,33.0,0.0,0,18,10,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,12,555000,0,100.0,92.0,33.0,0.0,0,20,10,0,10,0,110000,Kursus (Rp75k)
+bengkel,seimbang,13,580000,0,100.0,93.0,31.0,0.0,0,21,11,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,14,605000,0,100.0,94.0,31.0,0.0,0,21,12,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,15,580000,0,100.0,95.0,31.0,0.0,0,22,13,0,10,115000,140000,Shift 1 (Rp65k) | Job Dadakan (+Rp50k) | Kirim Uang ke Rumah (Rp100k)
+bengkel,seimbang,16,530000,0,100.0,96.0,31.0,0.0,0,23,14,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+bengkel,seimbang,17,555000,0,100.0,97.0,31.0,0.0,0,24,15,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+bengkel,seimbang,18,150000,0,100.0,98.0,34.0,0.0,0,25,15,1,10,0,405000,Ujian Tingkat Dasar (Rp100k) | Bangun Usaha Tahap 1 (Rp270k) | Olahraga | Istirahat/Hobi
+bengkel,seimbang,19,210000,0,100.0,99.0,34.0,0.0,0,25,16,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,20,195000,0,100.0,100.0,34.0,0.0,0,26,17,1,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+bengkel,seimbang,21,255000,0,100.0,100.0,34.0,0.0,0,26,18,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,22,315000,0,100.0,100.0,34.0,0.0,0,27,19,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,23,375000,0,100.0,100.0,34.0,0.0,0,27,20,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,24,265000,0,100.0,100.0,34.0,0.0,0,28,20,1,10,0,110000,Kursus (Rp75k)
+bengkel,seimbang,25,375000,0,100.0,100.0,32.0,0.0,0,29,21,1,10,150000,40000,Shift 1 (Rp100k) | Job Dadakan (+Rp50k)
+bengkel,seimbang,26,435000,0,100.0,100.0,32.0,0.0,0,29,22,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,27,495000,0,100.0,100.0,32.0,0.0,0,30,23,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,28,120000,0,100.0,100.0,32.0,0.0,0,30,24,2,10,100000,475000,Bangun Usaha Tahap 2 (Rp360k) | Shift 1 (Rp100k) | Kursus (Rp75k)
+bengkel,seimbang,29,180000,0,100.0,100.0,32.0,0.0,0,31,25,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,30,-205000,0,100.0,100.0,35.0,0.0,0,31,25,2,10,0,385000,Olahraga | Istirahat/Hobi | Pindah Kamar Bersama (Rp350k)
+bengkel,seimbang,31,-130000,0,95.6,99.0,35.0,0.0,0,31,26,2,10,100000,25000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,32,-55000,0,91.2,98.0,35.0,0.0,0,32,27,2,10,100000,25000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,33,20000,0,86.9,97.0,35.0,0.0,0,32,28,2,10,100000,25000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,34,80000,0,82.5,98.0,35.0,0.0,0,32,29,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,35,190000,0,80.1,99.0,35.0,0.0,0,33,30,2,10,150000,40000,Shift 1 (Rp100k) | Job Dadakan (+Rp50k)
+bengkel,seimbang,36,80000,0,100.0,100.0,35.0,0.0,0,34,30,2,10,0,110000,Kursus (Rp75k)
+bengkel,seimbang,37,140000,0,95.6,100.0,33.0,0.0,0,34,31,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,38,200000,0,90.9,100.0,33.0,0.0,0,35,32,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,39,260000,0,86.2,100.0,33.0,0.0,0,35,33,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,40,245000,0,76.5,100.0,33.0,10.0,0,36,34,2,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k) | Jujur Belum Bisa Kirim Obat Ibu
+bengkel,seimbang,41,305000,0,71.7,100.0,33.0,10.0,0,36,35,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,42,270000,0,100.0,100.0,36.0,0.0,0,36,35,2,10,0,35000,Olahraga | Istirahat/Hobi
+bengkel,seimbang,43,330000,0,95.8,100.0,36.0,0.0,0,37,36,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,44,315000,0,86.6,100.0,36.0,0.0,0,37,37,2,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+bengkel,seimbang,45,425000,0,84.4,100.0,36.0,0.0,0,38,38,2,10,150000,40000,Shift 1 (Rp100k) | Job Dadakan (+Rp50k)
+bengkel,seimbang,46,215000,0,80.2,100.0,36.0,0.0,0,38,39,3,10,100000,310000,Bangun Usaha Tahap 3 (Rp270k) | Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,47,275000,0,76.0,100.0,36.0,0.0,0,38,40,3,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+bengkel,seimbang,48,165000,0,100.0,100.0,36.0,0.0,0,40,40,3,10,0,110000,Kursus (Rp75k)
+bengkel,seimbang,49,275000,0,100.0,100.0,34.0,0.0,0,40,41,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,50,435000,0,97.4,100.0,34.0,0.0,0,40,42,3,10,200000,40000,Shift 1 (Rp150k) | Job Dadakan (+Rp50k)
+bengkel,seimbang,51,545000,0,100.0,100.0,34.0,0.0,0,41,43,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,52,655000,0,100.0,100.0,34.0,0.0,0,41,44,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,53,765000,0,100.0,100.0,34.0,0.0,0,41,45,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,54,730000,0,100.0,100.0,37.0,0.0,0,41,45,3,10,0,35000,Olahraga | Istirahat/Hobi
+bengkel,seimbang,55,890000,0,98.0,100.0,37.0,0.0,0,42,46,3,10,200000,40000,Shift 1 (Rp150k) | Job Dadakan (+Rp50k)
+bengkel,seimbang,56,1000000,0,100.0,100.0,37.0,0.0,0,42,47,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,57,1110000,0,100.0,100.0,37.0,0.0,0,42,48,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,58,1220000,0,100.0,100.0,37.0,0.0,0,43,49,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,59,1330000,0,100.0,100.0,37.0,0.0,0,43,50,3,10,150000,40000,Shift 1 (Rp150k) | Santai
+bengkel,seimbang,60,1295000,0,100.0,100.0,40.0,0.0,0,43,50,3,10,0,35000,Olahraga | Istirahat/Hobi
+bengkel,rajin_2shift,1,540000,0,100.0,79.0,30.0,10.0,0,10,1,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,2,580000,0,100.0,78.0,30.0,10.0,0,11,2,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,3,620000,0,100.0,77.0,30.0,10.0,0,11,3,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,4,660000,0,100.0,76.0,30.0,10.0,0,12,4,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,5,700000,0,100.0,75.0,30.0,10.0,0,13,5,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,6,740000,0,100.0,74.0,30.0,16.0,0,13,6,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,7,780000,0,100.0,73.0,28.0,22.0,0,14,7,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,8,820000,0,100.0,72.0,28.0,28.0,0,14,8,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,9,860000,0,100.0,71.0,28.0,34.0,0,15,9,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,10,900000,0,100.0,70.0,28.0,40.0,0,16,10,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,11,940000,0,100.0,69.0,28.0,46.0,0,16,11,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,12,980000,0,100.0,66.0,28.0,52.0,0,17,12,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,13,1020000,0,100.0,63.0,28.0,58.0,0,17,13,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,14,1060000,0,100.0,60.0,26.0,64.0,0,18,14,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,15,1000000,0,100.0,57.0,26.0,65.0,0,18,15,0,10,65000,125000,Shift 1 (Rp65k) | Kirim Uang ke Rumah (Rp100k)
+bengkel,rajin_2shift,16,1040000,0,100.0,54.0,26.0,71.0,0,19,16,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,17,1080000,0,99.1,48.0,26.0,77.0,0,19,17,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,18,1120000,0,98.1,42.0,26.0,83.0,0,19,18,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,19,1160000,0,82.2,36.0,26.0,89.0,0,19,19,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,20,1200000,0,66.2,30.0,26.0,95.0,0,20,20,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,21,1240000,0,50.3,24.0,24.0,100.0,0,20,21,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,22,1130000,0,34.0,18.0,24.0,100.0,0,20,22,0,10,65000,175000,"Shift 1 (Rp65k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+bengkel,rajin_2shift,23,1130000,0,59.0,26.0,24.0,95.0,0,20,22,0,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,24,1170000,0,42.7,20.0,24.0,95.0,0,21,23,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,25,1210000,0,26.4,14.0,24.0,95.0,0,21,24,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,26,1190000,0,51.4,8.0,24.0,95.0,0,21,24,0,10,0,20000,
+bengkel,rajin_2shift,27,1230000,0,35.1,2.0,24.0,95.0,0,21,25,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,28,1210000,750000,75.1,40.0,24.0,95.0,0,21,25,0,10,0,20000,RAWAT INAP 5 Hari (Utang Rp750k)
+bengkel,rajin_2shift,29,1210000,750000,100.0,48.0,24.0,90.0,0,21,25,0,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,30,1210000,750000,100.0,56.0,24.0,85.0,0,21,25,0,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,31,1210000,750000,100.0,64.0,24.0,80.0,0,21,25,0,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,32,1210000,750000,100.0,72.0,24.0,75.0,0,21,25,0,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,33,1210000,750000,100.0,80.0,24.0,70.0,0,21,25,0,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,34,1250000,750000,100.0,77.0,22.0,70.0,0,22,26,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,35,1290000,750000,100.0,74.0,22.0,70.0,0,22,27,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,36,1330000,750000,100.0,71.0,22.0,70.0,0,22,28,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,37,1370000,750000,100.0,68.0,22.0,70.0,0,22,29,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,38,1410000,750000,100.0,65.0,22.0,70.0,0,23,30,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,39,1450000,750000,98.3,59.0,22.0,76.0,0,23,31,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,40,1340000,750000,96.7,53.0,22.0,82.0,0,23,32,0,10,65000,175000,Shift 1 (Rp65k) | Bantu Obat Ibu (Rp150k)
+bengkel,rajin_2shift,41,1380000,750000,95.0,47.0,20.0,88.0,0,24,33,0,10,65000,25000,Shift 1 (Rp65k)
+bengkel,rajin_2shift,42,935000,750000,93.0,41.0,20.0,94.0,0,25,34,1,10,100000,545000,"Ujian Tingkat Dasar (Rp100k) | Bangun Usaha Tahap 1 (Rp270k) | Shift 1 (Rp100k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+bengkel,rajin_2shift,43,935000,750000,100.0,49.0,20.0,89.0,0,25,34,1,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,44,1010000,750000,98.0,43.0,20.0,89.0,0,25,35,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,45,1085000,750000,81.0,37.0,20.0,89.0,0,25,36,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,46,1160000,750000,64.0,31.0,20.0,89.0,0,25,37,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,47,1235000,750000,47.0,25.0,20.0,89.0,0,25,38,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,48,1310000,750000,30.0,19.0,20.0,89.0,0,26,39,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,49,1140000,750000,55.0,13.0,18.0,89.0,0,26,39,1,10,0,170000,"Sakit + Berobat Klinik (Rp150k, 1 hari)"
+bengkel,rajin_2shift,50,1140000,750000,80.0,21.0,18.0,84.0,0,26,39,1,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,51,1215000,750000,62.6,15.0,18.0,84.0,0,26,40,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,52,1290000,750000,45.3,9.0,18.0,84.0,0,26,41,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,53,1365000,750000,27.9,3.0,18.0,84.0,0,26,42,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,rajin_2shift,54,1345000,1500000,67.9,40.0,18.0,84.0,0,26,42,1,10,0,20000,RAWAT INAP 5 Hari (Utang Rp750k)
+bengkel,rajin_2shift,55,1345000,1500000,100.0,48.0,18.0,79.0,0,26,42,1,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,56,1345000,1500000,100.0,56.0,18.0,74.0,0,26,42,1,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,57,1345000,1500000,100.0,64.0,18.0,69.0,0,26,42,1,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,58,1345000,1500000,100.0,72.0,18.0,64.0,0,26,42,1,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,59,1345000,1500000,100.0,80.0,18.0,59.0,0,26,42,1,10,0,0,Pemulihan Sakit
+bengkel,rajin_2shift,60,1420000,1500000,100.0,77.0,18.0,59.0,0,26,43,1,10,100000,25000,Shift 1 (Rp100k)
+bengkel,santai,1,525000,0,100.0,81.0,30.0,2.0,0,10,1,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,2,550000,0,100.0,82.0,30.0,0.0,0,11,2,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,3,515000,0,100.0,83.0,30.0,0.0,0,11,2,0,10,0,35000,Santai/Memancing
+bengkel,santai,4,540000,0,100.0,84.0,30.0,0.0,0,11,3,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,5,565000,0,100.0,85.0,30.0,0.0,0,12,4,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,6,530000,0,100.0,86.0,30.0,0.0,0,12,4,0,10,0,35000,Santai/Memancing
+bengkel,santai,7,555000,0,100.0,87.0,28.0,0.0,0,13,5,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,8,505000,0,100.0,88.0,28.0,0.0,0,14,6,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+bengkel,santai,9,470000,0,100.0,89.0,28.0,0.0,0,14,6,0,10,0,35000,Santai/Memancing
+bengkel,santai,10,495000,0,100.0,90.0,28.0,0.0,0,14,7,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,11,520000,0,100.0,91.0,28.0,0.0,0,15,8,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,12,485000,0,100.0,92.0,28.0,0.0,0,15,8,0,10,0,35000,Santai/Memancing
+bengkel,santai,13,510000,0,100.0,93.0,28.0,0.0,0,15,9,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,14,535000,0,100.0,94.0,26.0,0.0,0,16,10,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,15,400000,0,100.0,95.0,26.0,0.0,0,16,10,0,10,0,135000,Santai/Memancing | Kirim Uang ke Rumah (Rp100k)
+bengkel,santai,16,350000,0,100.0,96.0,26.0,0.0,0,17,11,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+bengkel,santai,17,375000,0,100.0,97.0,26.0,0.0,0,18,12,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,18,340000,0,100.0,98.0,26.0,0.0,0,18,12,0,10,0,35000,Santai/Memancing
+bengkel,santai,19,365000,0,100.0,99.0,26.0,0.0,0,18,13,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,20,390000,0,100.0,100.0,26.0,0.0,0,19,14,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,21,355000,0,100.0,100.0,24.0,0.0,0,19,14,0,10,0,35000,Santai/Memancing
+bengkel,santai,22,380000,0,100.0,100.0,24.0,0.0,0,20,15,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,23,405000,0,100.0,100.0,24.0,0.0,0,20,16,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,24,295000,0,100.0,100.0,24.0,0.0,0,22,16,0,10,0,110000,Kursus (Rp75k)
+bengkel,santai,25,320000,0,100.0,100.0,24.0,0.0,0,23,17,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,26,345000,0,100.0,100.0,24.0,0.0,0,23,18,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,27,310000,0,100.0,100.0,24.0,0.0,0,23,18,0,10,0,35000,Santai/Memancing
+bengkel,santai,28,335000,0,100.0,100.0,22.0,0.0,0,24,19,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+bengkel,santai,29,295000,0,100.0,100.0,22.0,0.0,0,25,20,0,10,100000,140000,Ujian Tingkat Dasar (Rp100k) | Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,30,-90000,0,100.0,100.0,22.0,0.0,0,25,20,0,10,0,385000,Santai/Memancing | Pindah Kamar Bersama (Rp350k)
+bengkel,santai,31,-15000,0,100.0,99.0,22.0,0.0,0,25,21,0,10,100000,25000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,32,45000,0,100.0,100.0,22.0,0.0,0,26,22,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,33,25000,0,100.0,99.0,22.0,0.0,0,26,22,0,10,0,20000,Santai/Memancing
+bengkel,santai,34,85000,0,100.0,100.0,22.0,0.0,0,26,23,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,35,145000,0,100.0,100.0,20.0,0.0,0,26,24,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,36,110000,0,100.0,100.0,20.0,0.0,0,26,24,0,10,0,35000,Santai/Memancing
+bengkel,santai,37,170000,0,100.0,100.0,20.0,0.0,0,27,25,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,38,230000,0,100.0,100.0,20.0,0.0,0,27,26,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,39,195000,0,100.0,100.0,20.0,0.0,0,27,26,0,10,0,35000,Santai/Memancing
+bengkel,santai,40,180000,0,88.0,100.0,20.0,10.0,0,28,27,0,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k) | Jujur Belum Bisa Kirim Obat Ibu
+bengkel,santai,41,240000,0,100.0,100.0,20.0,2.0,0,28,28,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,42,205000,0,100.0,100.0,18.0,0.0,0,28,28,0,10,0,35000,Santai/Memancing
+bengkel,santai,43,265000,0,100.0,100.0,18.0,0.0,0,28,29,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,44,325000,0,100.0,100.0,18.0,0.0,0,29,30,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,45,290000,0,100.0,100.0,18.0,0.0,0,29,30,0,10,0,35000,Santai/Memancing
+bengkel,santai,46,350000,0,100.0,100.0,18.0,0.0,0,29,31,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,47,410000,0,100.0,100.0,18.0,0.0,0,29,32,0,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,48,105000,0,100.0,100.0,18.0,0.0,0,29,32,1,10,0,305000,Bangun Usaha Tahap 1 (Rp270k) | Santai/Memancing
+bengkel,santai,49,165000,0,100.0,100.0,16.0,0.0,0,30,33,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,50,225000,0,100.0,100.0,16.0,0.0,0,30,34,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,51,190000,0,100.0,100.0,16.0,0.0,0,30,34,1,10,0,35000,Santai/Memancing
+bengkel,santai,52,250000,0,100.0,100.0,16.0,0.0,0,30,35,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,53,310000,0,100.0,100.0,16.0,0.0,0,31,36,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,54,275000,0,100.0,100.0,16.0,0.0,0,31,36,1,10,0,35000,Santai/Memancing
+bengkel,santai,55,335000,0,100.0,100.0,16.0,0.0,0,31,37,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,56,320000,0,87.3,100.0,14.0,0.0,0,32,38,1,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+bengkel,santai,57,285000,0,100.0,100.0,14.0,0.0,0,32,38,1,10,0,35000,Santai/Memancing
+bengkel,santai,58,345000,0,100.0,100.0,14.0,0.0,0,32,39,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,59,405000,0,100.0,100.0,14.0,0.0,0,32,40,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+bengkel,santai,60,25000,0,100.0,99.0,14.0,0.0,0,32,40,2,10,0,380000,Bangun Usaha Tahap 2 (Rp360k) | Santai/Memancing
+desainer,seimbang,1,525000,0,100.0,81.0,30.0,10.0,0,10,1,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,2,550000,0,100.0,82.0,30.0,10.0,0,11,2,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,3,575000,0,100.0,83.0,30.0,10.0,0,12,3,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,4,525000,0,100.0,84.0,30.0,10.0,0,14,4,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+desainer,seimbang,5,600000,0,100.0,85.0,30.0,10.0,0,14,5,0,10,115000,40000,Shift 1 (Rp65k) | Job Dadakan (+Rp50k)
+desainer,seimbang,6,565000,0,100.0,86.0,33.0,0.0,0,14,5,0,10,0,35000,Olahraga | Istirahat/Hobi
+desainer,seimbang,7,590000,0,100.0,87.0,33.0,0.0,0,15,6,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,8,540000,0,100.0,88.0,33.0,0.0,0,17,7,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+desainer,seimbang,9,565000,0,100.0,89.0,33.0,0.0,0,18,8,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,10,640000,0,100.0,90.0,33.0,0.0,0,18,9,0,10,115000,40000,Shift 1 (Rp65k) | Job Dadakan (+Rp50k)
+desainer,seimbang,11,665000,0,100.0,91.0,33.0,0.0,0,19,10,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,12,555000,0,100.0,92.0,33.0,0.0,0,21,10,0,10,0,110000,Kursus (Rp75k)
+desainer,seimbang,13,580000,0,100.0,93.0,31.0,0.0,0,22,11,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,14,605000,0,100.0,94.0,31.0,0.0,0,23,12,0,10,65000,40000,Shift 1 (Rp65k) | Latihan Mandiri
+desainer,seimbang,15,580000,0,100.0,95.0,31.0,0.0,0,24,13,0,10,115000,140000,Shift 1 (Rp65k) | Job Dadakan (+Rp50k) | Kirim Uang ke Rumah (Rp100k)
+desainer,seimbang,16,375000,0,100.0,96.0,31.0,0.0,0,25,14,1,10,100000,305000,Ujian Tingkat Dasar (Rp100k) | Bangun Usaha Tahap 1 (Rp90k) | Shift 1 (Rp100k) | Kursus (Rp75k)
+desainer,seimbang,17,435000,0,100.0,97.0,31.0,0.0,0,26,15,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,18,400000,0,100.0,98.0,34.0,0.0,0,26,15,1,10,0,35000,Olahraga | Istirahat/Hobi
+desainer,seimbang,19,460000,0,100.0,99.0,34.0,0.0,0,26,16,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,20,445000,0,100.0,100.0,34.0,0.0,0,27,17,1,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+desainer,seimbang,21,505000,0,100.0,100.0,34.0,0.0,0,28,18,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,22,565000,0,100.0,100.0,34.0,0.0,0,28,19,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,23,625000,0,100.0,100.0,34.0,0.0,0,29,20,1,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,24,515000,0,100.0,100.0,34.0,0.0,0,30,20,1,10,0,110000,Kursus (Rp75k)
+desainer,seimbang,25,505000,0,100.0,100.0,32.0,0.0,0,30,21,2,10,150000,160000,Bangun Usaha Tahap 2 (Rp120k) | Shift 1 (Rp100k) | Job Dadakan (+Rp50k)
+desainer,seimbang,26,565000,0,100.0,100.0,32.0,0.0,0,31,22,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,27,625000,0,100.0,100.0,32.0,0.0,0,31,23,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,28,610000,0,100.0,100.0,32.0,0.0,0,32,24,2,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+desainer,seimbang,29,670000,0,100.0,100.0,32.0,0.0,0,33,25,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,30,35000,0,100.0,100.0,35.0,0.0,0,33,25,2,10,0,635000,Olahraga | Istirahat/Hobi | Bayar Kos (Rp600k)
+desainer,seimbang,31,95000,0,100.0,100.0,35.0,0.0,0,33,26,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,32,80000,0,100.0,100.0,35.0,0.0,0,34,27,2,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+desainer,seimbang,33,140000,0,100.0,100.0,35.0,0.0,0,35,28,2,10,100000,40000,Shift 1 (Rp100k) | Latihan Mandiri
+desainer,seimbang,34,270000,0,100.0,100.0,35.0,0.0,0,35,29,2,10,170000,40000,Shift 1 (Rp170k) | Latihan Mandiri
+desainer,seimbang,35,360000,0,100.0,100.0,35.0,0.0,0,35,30,3,10,220000,130000,Bangun Usaha Tahap 3 (Rp90k) | Shift 1 (Rp170k) | Job Dadakan (+Rp50k)
+desainer,seimbang,36,250000,0,100.0,100.0,35.0,0.0,0,37,30,3,10,0,110000,Kursus (Rp75k)
+desainer,seimbang,37,380000,0,100.0,100.0,33.0,0.0,0,37,31,3,10,170000,40000,Shift 1 (Rp170k) | Latihan Mandiri
+desainer,seimbang,38,510000,0,100.0,100.0,33.0,0.0,0,38,32,3,10,170000,40000,Shift 1 (Rp170k) | Latihan Mandiri
+desainer,seimbang,39,640000,0,100.0,100.0,33.0,0.0,0,38,33,3,10,170000,40000,Shift 1 (Rp170k) | Latihan Mandiri
+desainer,seimbang,40,545000,0,100.0,100.0,33.0,0.0,0,39,34,3,10,170000,265000,Shift 1 (Rp170k) | Kursus (Rp75k) | Bantu Obat Ibu (Rp150k)
+desainer,seimbang,41,675000,0,100.0,100.0,33.0,0.0,0,39,35,3,10,170000,40000,Shift 1 (Rp170k) | Latihan Mandiri
+desainer,seimbang,42,640000,0,100.0,100.0,36.0,0.0,0,39,35,3,10,0,35000,Olahraga | Istirahat/Hobi
+desainer,seimbang,43,770000,0,100.0,100.0,36.0,0.0,0,40,36,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,44,300000,0,100.0,100.0,36.0,0.0,0,40,37,3,10,170000,640000,Beli Laptop Bekas (Rp600k) | Shift 1 (Rp170k) | Santai
+desainer,seimbang,45,480000,0,100.0,100.0,36.0,0.0,0,41,38,3,10,220000,40000,Shift 1 (Rp170k) | Job Dadakan (+Rp50k)
+desainer,seimbang,46,610000,0,100.0,100.0,36.0,0.0,0,41,39,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,47,740000,0,100.0,100.0,36.0,0.0,0,41,40,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,48,705000,0,100.0,100.0,39.0,0.0,0,41,40,3,10,0,35000,Olahraga | Istirahat/Hobi
+desainer,seimbang,49,835000,0,100.0,100.0,39.0,0.0,0,42,41,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,50,1015000,0,100.0,100.0,39.0,0.0,0,42,42,3,10,220000,40000,Shift 1 (Rp170k) | Job Dadakan (+Rp50k)
+desainer,seimbang,51,1145000,0,100.0,100.0,39.0,0.0,0,42,43,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,52,1275000,0,100.0,100.0,39.0,0.0,0,43,44,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,53,1405000,0,100.0,100.0,39.0,0.0,0,43,45,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,54,1370000,0,100.0,100.0,42.0,0.0,0,43,45,3,10,0,35000,Olahraga | Istirahat/Hobi
+desainer,seimbang,55,1550000,0,100.0,100.0,42.0,0.0,0,43,46,3,10,220000,40000,Shift 1 (Rp170k) | Job Dadakan (+Rp50k)
+desainer,seimbang,56,1680000,0,100.0,100.0,42.0,0.0,0,44,47,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,57,1810000,0,100.0,100.0,42.0,0.0,0,44,48,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,58,1940000,0,100.0,100.0,42.0,0.0,0,44,49,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,59,2070000,0,100.0,100.0,42.0,0.0,0,45,50,3,10,170000,40000,Shift 1 (Rp170k) | Santai
+desainer,seimbang,60,2035000,0,100.0,100.0,45.0,0.0,0,45,50,3,10,0,35000,Olahraga | Istirahat/Hobi
+desainer,rajin_2shift,1,540000,0,100.0,79.0,30.0,10.0,0,10,1,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,2,580000,0,100.0,78.0,30.0,10.0,0,11,2,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,3,620000,0,100.0,77.0,30.0,10.0,0,11,3,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,4,725000,0,92.1,76.0,30.0,22.0,1,12,5,0,10,130000,25000,Shift 1 (Rp65k) | Shift 2 (Rp65k)
+desainer,rajin_2shift,5,830000,0,78.2,75.0,30.0,34.0,2,13,7,0,10,130000,25000,Shift 1 (Rp65k) | Shift 2 (Rp65k)
+desainer,rajin_2shift,6,335000,0,43.4,69.0,30.0,52.0,3,14,9,0,10,130000,625000,Beli Laptop Bekas (Rp600k) | Shift 1 (Rp65k) | Shift 2 (Rp65k)
+desainer,rajin_2shift,7,375000,0,57.6,66.0,28.0,58.0,2,14,10,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,8,415000,0,77.6,63.0,28.0,64.0,1,14,11,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,9,520000,0,33.1,57.0,28.0,82.0,2,15,13,0,10,130000,25000,Shift 1 (Rp65k) | Shift 2 (Rp65k)
+desainer,rajin_2shift,10,560000,0,38.1,51.0,28.0,88.0,1,15,14,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,11,600000,0,49.1,45.0,28.0,94.0,0,15,15,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,12,640000,0,45.1,39.0,28.0,100.0,0,16,16,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,13,680000,0,41.1,33.0,28.0,100.0,0,16,17,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,14,720000,0,37.1,27.0,26.0,100.0,0,16,18,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,15,660000,0,32.9,21.0,26.0,95.0,0,16,19,0,10,65000,125000,Shift 1 (Rp65k) | Kirim Uang ke Rumah (Rp100k)
+desainer,rajin_2shift,16,550000,0,28.6,15.0,26.0,100.0,0,17,20,0,10,65000,175000,"Shift 1 (Rp65k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+desainer,rajin_2shift,17,550000,0,53.6,23.0,26.0,95.0,0,17,20,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,18,590000,0,49.4,17.0,26.0,95.0,0,17,21,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,19,630000,0,45.1,11.0,26.0,95.0,0,17,22,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,20,670000,0,40.9,5.0,26.0,95.0,0,18,23,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,21,710000,750000,51.6,40.0,26.0,95.0,0,18,24,0,10,65000,25000,Shift 1 (Rp65k) | RAWAT INAP 5 Hari (Utang Rp750k)
+desainer,rajin_2shift,22,710000,750000,91.6,48.0,26.0,90.0,0,18,24,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,23,710000,750000,100.0,56.0,26.0,85.0,0,18,24,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,24,710000,750000,100.0,64.0,26.0,80.0,0,18,24,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,25,710000,750000,100.0,72.0,26.0,75.0,0,18,24,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,26,710000,750000,100.0,80.0,26.0,70.0,0,18,24,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,27,815000,750000,60.9,74.0,24.0,82.0,1,18,26,0,10,130000,25000,Shift 1 (Rp65k) | Shift 2 (Rp65k)
+desainer,rajin_2shift,28,855000,750000,71.4,68.0,24.0,82.0,0,19,27,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,29,895000,750000,81.9,62.0,24.0,82.0,0,19,28,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,30,400000,750000,42.1,56.0,24.0,94.0,1,19,30,0,10,130000,625000,Shift 1 (Rp65k) | Shift 2 (Rp65k) | Bayar Kos (Rp600k)
+desainer,rajin_2shift,31,440000,750000,52.6,50.0,24.0,94.0,0,20,31,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,32,480000,750000,63.1,44.0,24.0,100.0,0,20,32,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,33,370000,750000,58.6,38.0,24.0,100.0,0,20,33,0,10,65000,175000,"Shift 1 (Rp65k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+desainer,rajin_2shift,34,370000,750000,98.6,46.0,24.0,95.0,0,20,33,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,35,475000,750000,58.9,40.0,22.0,100.0,1,21,35,0,10,130000,25000,Shift 1 (Rp65k) | Shift 2 (Rp65k)
+desainer,rajin_2shift,36,515000,750000,54.1,34.0,22.0,100.0,0,21,36,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,37,555000,750000,49.4,28.0,22.0,100.0,0,21,37,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,38,595000,750000,44.6,22.0,22.0,100.0,0,22,38,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,39,635000,750000,39.9,16.0,22.0,100.0,0,22,39,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,40,375000,750000,35.1,10.0,22.0,100.0,0,22,40,0,10,65000,325000,"Shift 1 (Rp65k) | Bantu Obat Ibu (Rp150k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+desainer,rajin_2shift,41,375000,750000,60.1,18.0,22.0,95.0,0,22,40,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,42,415000,750000,55.4,12.0,22.0,95.0,0,23,41,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,43,455000,750000,50.6,6.0,20.0,95.0,0,23,42,0,10,65000,25000,Shift 1 (Rp65k)
+desainer,rajin_2shift,44,495000,1500000,60.6,40.0,20.0,95.0,0,23,43,0,10,65000,25000,Shift 1 (Rp65k) | RAWAT INAP 5 Hari (Utang Rp750k)
+desainer,rajin_2shift,45,495000,1500000,100.0,48.0,20.0,90.0,0,23,43,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,46,495000,1500000,100.0,56.0,20.0,85.0,0,23,43,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,47,495000,1500000,100.0,64.0,20.0,80.0,0,23,43,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,48,495000,1500000,100.0,72.0,20.0,75.0,0,23,43,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,49,495000,1500000,100.0,80.0,20.0,70.0,0,23,43,0,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,50,600000,1500000,59.0,74.0,20.0,82.0,1,24,45,0,10,130000,25000,Shift 1 (Rp65k) | Shift 2 (Rp65k)
+desainer,rajin_2shift,51,485000,1500000,69.0,68.0,20.0,82.0,0,25,46,1,10,100000,215000,Ujian Tingkat Dasar (Rp100k) | Bangun Usaha Tahap 1 (Rp90k) | Shift 1 (Rp100k)
+desainer,rajin_2shift,52,560000,1500000,79.0,62.0,20.0,82.0,0,25,47,1,10,100000,25000,Shift 1 (Rp100k)
+desainer,rajin_2shift,53,735000,1500000,38.0,56.0,20.0,94.0,1,25,49,1,10,200000,25000,Shift 1 (Rp100k) | Shift 2 (Rp100k)
+desainer,rajin_2shift,54,810000,1500000,48.0,50.0,20.0,94.0,0,25,50,1,10,100000,25000,Shift 1 (Rp100k)
+desainer,rajin_2shift,55,885000,1500000,58.0,44.0,18.0,100.0,0,25,51,1,10,100000,25000,Shift 1 (Rp100k)
+desainer,rajin_2shift,56,960000,1500000,52.8,38.0,18.0,100.0,0,26,52,1,10,100000,25000,Shift 1 (Rp100k)
+desainer,rajin_2shift,57,885000,1500000,47.5,32.0,18.0,100.0,0,26,53,1,10,100000,175000,"Shift 1 (Rp100k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+desainer,rajin_2shift,58,885000,1500000,87.5,40.0,18.0,95.0,0,26,53,1,10,0,0,Pemulihan Sakit
+desainer,rajin_2shift,59,1060000,1500000,30.9,34.0,18.0,100.0,1,26,55,1,10,200000,25000,Shift 1 (Rp100k) | Shift 2 (Rp100k)
+desainer,rajin_2shift,60,1135000,1500000,25.6,28.0,18.0,100.0,0,26,56,1,10,100000,25000,Shift 1 (Rp100k)
+desainer,santai,1,525000,0,100.0,81.0,30.0,2.0,0,10,1,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,2,550000,0,100.0,82.0,30.0,0.0,0,11,2,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,3,515000,0,100.0,83.0,30.0,0.0,0,11,2,0,10,0,35000,Santai/Memancing
+desainer,santai,4,540000,0,100.0,84.0,30.0,0.0,0,11,3,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,5,565000,0,100.0,85.0,30.0,0.0,0,12,4,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,6,530000,0,100.0,86.0,30.0,0.0,0,12,4,0,10,0,35000,Santai/Memancing
+desainer,santai,7,555000,0,100.0,87.0,28.0,0.0,0,13,5,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,8,505000,0,100.0,88.0,28.0,0.0,0,14,6,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+desainer,santai,9,470000,0,100.0,89.0,28.0,0.0,0,14,6,0,10,0,35000,Santai/Memancing
+desainer,santai,10,495000,0,100.0,90.0,28.0,0.0,0,15,7,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,11,520000,0,100.0,91.0,28.0,0.0,0,15,8,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,12,485000,0,100.0,92.0,28.0,0.0,0,15,8,0,10,0,35000,Santai/Memancing
+desainer,santai,13,510000,0,100.0,93.0,28.0,0.0,0,16,9,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,14,535000,0,100.0,94.0,26.0,0.0,0,17,10,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,15,400000,0,100.0,95.0,26.0,0.0,0,17,10,0,10,0,135000,Santai/Memancing | Kirim Uang ke Rumah (Rp100k)
+desainer,santai,16,350000,0,100.0,96.0,26.0,0.0,0,18,11,0,10,65000,115000,Shift 1 (Rp65k) | Kursus (Rp75k)
+desainer,santai,17,375000,0,100.0,97.0,26.0,0.0,0,19,12,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,18,340000,0,100.0,98.0,26.0,0.0,0,19,12,0,10,0,35000,Santai/Memancing
+desainer,santai,19,365000,0,100.0,99.0,26.0,0.0,0,19,13,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,20,390000,0,100.0,100.0,26.0,0.0,0,20,14,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,21,355000,0,100.0,100.0,24.0,0.0,0,20,14,0,10,0,35000,Santai/Memancing
+desainer,santai,22,380000,0,100.0,100.0,24.0,0.0,0,21,15,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,23,405000,0,100.0,100.0,24.0,0.0,0,21,16,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,24,295000,0,100.0,100.0,24.0,0.0,0,23,16,0,10,0,110000,Kursus (Rp75k)
+desainer,santai,25,320000,0,100.0,100.0,24.0,0.0,0,24,17,0,10,65000,40000,Shift 1 (Rp65k) | Santai/Memancing
+desainer,santai,26,190000,0,100.0,100.0,24.0,0.0,0,25,18,1,10,100000,230000,Ujian Tingkat Dasar (Rp100k) | Bangun Usaha Tahap 1 (Rp90k) | Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,27,155000,0,100.0,100.0,24.0,0.0,0,25,18,1,10,0,35000,Santai/Memancing
+desainer,santai,28,215000,0,100.0,100.0,22.0,0.0,0,25,19,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,29,275000,0,100.0,100.0,22.0,0.0,0,26,20,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,30,-110000,0,100.0,100.0,22.0,0.0,0,26,20,1,10,0,385000,Santai/Memancing | Pindah Kamar Bersama (Rp350k)
+desainer,santai,31,-35000,0,100.0,99.0,22.0,0.0,0,26,21,1,10,100000,25000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,32,25000,0,100.0,100.0,22.0,0.0,0,26,22,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,33,5000,0,100.0,99.0,22.0,0.0,0,26,22,1,10,0,20000,Santai/Memancing
+desainer,santai,34,65000,0,100.0,100.0,22.0,0.0,0,27,23,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,35,125000,0,100.0,100.0,20.0,0.0,0,27,24,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,36,90000,0,100.0,100.0,20.0,0.0,0,27,24,1,10,0,35000,Santai/Memancing
+desainer,santai,37,150000,0,100.0,100.0,20.0,0.0,0,27,25,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,38,210000,0,100.0,100.0,20.0,0.0,0,28,26,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,39,175000,0,100.0,100.0,20.0,0.0,0,28,26,1,10,0,35000,Santai/Memancing
+desainer,santai,40,160000,0,100.0,100.0,20.0,10.0,0,29,27,1,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k) | Jujur Belum Bisa Kirim Obat Ibu
+desainer,santai,41,220000,0,100.0,100.0,20.0,2.0,0,29,28,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,42,185000,0,100.0,100.0,18.0,0.0,0,29,28,1,10,0,35000,Santai/Memancing
+desainer,santai,43,245000,0,100.0,100.0,18.0,0.0,0,29,29,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,44,305000,0,100.0,100.0,18.0,0.0,0,30,30,1,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,45,150000,0,100.0,100.0,18.0,0.0,0,30,30,2,10,0,155000,Bangun Usaha Tahap 2 (Rp120k) | Santai/Memancing
+desainer,santai,46,210000,0,100.0,100.0,18.0,0.0,0,30,31,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,47,270000,0,100.0,100.0,18.0,0.0,0,30,32,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,48,160000,0,100.0,100.0,18.0,0.0,0,31,32,2,10,0,110000,Kursus (Rp75k)
+desainer,santai,49,220000,0,100.0,100.0,16.0,0.0,0,32,33,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,50,280000,0,100.0,100.0,16.0,0.0,0,32,34,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,51,245000,0,100.0,100.0,16.0,0.0,0,32,34,2,10,0,35000,Santai/Memancing
+desainer,santai,52,305000,0,100.0,100.0,16.0,0.0,0,32,35,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,53,365000,0,100.0,100.0,16.0,0.0,0,33,36,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,54,330000,0,100.0,100.0,16.0,0.0,0,33,36,2,10,0,35000,Santai/Memancing
+desainer,santai,55,390000,0,100.0,100.0,16.0,0.0,0,33,37,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,56,375000,0,99.5,100.0,14.0,0.0,0,34,38,2,10,100000,115000,Shift 1 (Rp100k) | Kursus (Rp75k)
+desainer,santai,57,340000,0,100.0,100.0,14.0,0.0,0,34,38,2,10,0,35000,Santai/Memancing
+desainer,santai,58,400000,0,100.0,100.0,14.0,0.0,0,34,39,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,59,460000,0,100.0,100.0,14.0,0.0,0,35,40,2,10,100000,40000,Shift 1 (Rp100k) | Santai/Memancing
+desainer,santai,60,335000,0,100.0,100.0,14.0,0.0,0,35,40,3,10,0,125000,Bangun Usaha Tahap 3 (Rp90k) | Santai/Memancing
+kuliah,seimbang,1,520000,0,100.0,81.0,30.0,10.0,0,10,1,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,2,540000,0,100.0,82.0,30.0,10.0,0,11,2,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,3,560000,0,100.0,83.0,30.0,10.0,0,12,3,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,4,505000,0,100.0,84.0,30.0,10.0,0,14,4,0,10,60000,115000,Shift 1 (Rp60k) | Kursus (Rp75k)
+kuliah,seimbang,5,575000,0,100.0,85.0,30.0,10.0,0,14,5,0,10,110000,40000,Shift 1 (Rp60k) | Job Dadakan (+Rp50k)
+kuliah,seimbang,6,540000,0,100.0,86.0,33.0,0.0,0,14,5,0,10,0,35000,Olahraga | Istirahat/Hobi
+kuliah,seimbang,7,560000,0,100.0,87.0,33.0,0.0,0,15,6,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,8,505000,0,100.0,88.0,33.0,0.0,0,17,7,0,10,60000,115000,Shift 1 (Rp60k) | Kursus (Rp75k)
+kuliah,seimbang,9,525000,0,100.0,89.0,33.0,0.0,0,18,8,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,10,595000,0,100.0,90.0,33.0,0.0,0,18,9,0,10,110000,40000,Shift 1 (Rp60k) | Job Dadakan (+Rp50k)
+kuliah,seimbang,11,615000,0,100.0,91.0,33.0,0.0,0,19,10,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,12,505000,0,100.0,92.0,33.0,0.0,0,21,10,0,10,0,110000,Kursus (Rp75k)
+kuliah,seimbang,13,525000,0,100.0,93.0,31.0,0.0,0,22,11,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,14,545000,0,100.0,94.0,31.0,0.0,0,23,12,0,10,60000,40000,Shift 1 (Rp60k) | Latihan Mandiri
+kuliah,seimbang,15,515000,0,100.0,95.0,31.0,0.0,0,24,13,0,10,110000,140000,Shift 1 (Rp60k) | Job Dadakan (+Rp50k) | Kirim Uang ke Rumah (Rp100k)
+kuliah,seimbang,16,410000,0,100.0,96.0,31.0,0.0,0,25,14,0,10,110000,215000,Ujian Tingkat Dasar (Rp100k) | Shift 1 (Rp110k) | Kursus (Rp75k)
+kuliah,seimbang,17,480000,0,100.0,97.0,31.0,0.0,0,26,15,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,18,445000,0,100.0,98.0,34.0,0.0,0,26,15,0,10,0,35000,Olahraga | Istirahat/Hobi
+kuliah,seimbang,19,515000,0,100.0,99.0,34.0,0.0,0,26,16,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,20,510000,0,100.0,100.0,34.0,0.0,0,27,17,0,10,110000,115000,Shift 1 (Rp110k) | Kursus (Rp75k)
+kuliah,seimbang,21,580000,0,100.0,100.0,34.0,0.0,0,28,18,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,22,650000,0,100.0,100.0,34.0,0.0,0,28,19,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,23,720000,0,100.0,100.0,34.0,0.0,0,29,20,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,24,610000,0,100.0,100.0,34.0,0.0,0,30,20,0,10,0,110000,Kursus (Rp75k)
+kuliah,seimbang,25,730000,0,100.0,100.0,32.0,0.0,0,30,21,0,10,160000,40000,Shift 1 (Rp110k) | Job Dadakan (+Rp50k)
+kuliah,seimbang,26,800000,0,100.0,100.0,32.0,0.0,0,31,22,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,27,870000,0,100.0,100.0,32.0,0.0,0,31,23,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,28,865000,0,100.0,100.0,32.0,0.0,0,32,24,0,10,110000,115000,Shift 1 (Rp110k) | Kursus (Rp75k)
+kuliah,seimbang,29,935000,0,100.0,100.0,32.0,0.0,0,33,25,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,30,300000,0,100.0,100.0,35.0,0.0,0,33,25,0,10,0,635000,Olahraga | Istirahat/Hobi | Bayar Kos (Rp600k)
+kuliah,seimbang,31,370000,0,100.0,100.0,35.0,0.0,0,33,26,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,32,365000,0,100.0,100.0,35.0,0.0,0,34,27,0,10,110000,115000,Shift 1 (Rp110k) | Kursus (Rp75k)
+kuliah,seimbang,33,435000,0,100.0,100.0,35.0,0.0,0,35,28,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,34,505000,0,100.0,100.0,35.0,0.0,0,35,29,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,35,625000,0,100.0,100.0,35.0,0.0,0,35,30,0,10,160000,40000,Shift 1 (Rp110k) | Job Dadakan (+Rp50k)
+kuliah,seimbang,36,515000,0,100.0,100.0,35.0,0.0,0,37,30,0,10,0,110000,Kursus (Rp75k)
+kuliah,seimbang,37,585000,0,100.0,100.0,33.0,0.0,0,37,31,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,38,655000,0,100.0,100.0,33.0,0.0,0,38,32,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,39,725000,0,100.0,100.0,33.0,0.0,0,38,33,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,40,570000,0,100.0,100.0,33.0,0.0,0,39,34,0,10,110000,265000,Shift 1 (Rp110k) | Kursus (Rp75k) | Bantu Obat Ibu (Rp150k)
+kuliah,seimbang,41,640000,0,100.0,100.0,33.0,0.0,0,39,35,0,10,110000,40000,Shift 1 (Rp110k) | Latihan Mandiri
+kuliah,seimbang,42,605000,0,100.0,100.0,36.0,0.0,0,39,35,0,10,0,35000,Olahraga | Istirahat/Hobi
+kuliah,seimbang,43,675000,0,100.0,100.0,36.0,0.0,0,40,36,0,10,110000,40000,Shift 1 (Rp110k) | Santai
+kuliah,seimbang,44,765000,0,100.0,100.0,36.0,0.0,0,40,37,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,45,905000,0,100.0,100.0,36.0,0.0,0,41,38,0,10,180000,40000,Shift 1 (Rp130k) | Job Dadakan (+Rp50k)
+kuliah,seimbang,46,995000,0,100.0,100.0,36.0,0.0,0,41,39,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,47,1085000,0,100.0,100.0,36.0,0.0,0,41,40,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,48,1050000,0,100.0,100.0,39.0,0.0,0,41,40,0,10,0,35000,Olahraga | Istirahat/Hobi
+kuliah,seimbang,49,1140000,0,100.0,100.0,39.0,0.0,0,42,41,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,50,1280000,0,100.0,100.0,39.0,0.0,0,42,42,0,10,180000,40000,Shift 1 (Rp130k) | Job Dadakan (+Rp50k)
+kuliah,seimbang,51,1370000,0,100.0,100.0,39.0,0.0,0,42,43,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,52,1460000,0,100.0,100.0,39.0,0.0,0,43,44,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,53,1550000,0,100.0,100.0,39.0,0.0,0,43,45,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,54,1515000,0,100.0,100.0,42.0,0.0,0,43,45,0,10,0,35000,Olahraga | Istirahat/Hobi
+kuliah,seimbang,55,1655000,0,100.0,100.0,42.0,0.0,0,43,46,0,10,180000,40000,Shift 1 (Rp130k) | Job Dadakan (+Rp50k)
+kuliah,seimbang,56,1745000,0,100.0,100.0,42.0,0.0,0,44,47,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,57,1835000,0,100.0,100.0,42.0,0.0,0,44,48,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,58,1925000,0,100.0,100.0,42.0,0.0,0,44,49,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,59,2015000,0,100.0,100.0,42.0,0.0,0,45,50,0,10,130000,40000,Shift 1 (Rp130k) | Santai
+kuliah,seimbang,60,1980000,0,100.0,100.0,45.0,0.0,0,45,50,0,10,0,35000,Olahraga | Istirahat/Hobi
+kuliah,rajin_2shift,1,535000,0,100.0,79.0,30.0,10.0,0,10,1,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,2,570000,0,100.0,78.0,30.0,10.0,0,11,2,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,3,605000,0,100.0,77.0,30.0,10.0,0,11,3,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,4,700000,0,100.0,76.0,30.0,22.0,1,12,5,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,5,795000,0,100.0,75.0,30.0,34.0,2,13,7,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,6,890000,0,79.5,69.0,30.0,52.0,3,14,9,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,7,985000,0,53.0,63.0,28.0,70.0,4,15,11,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,8,1020000,0,51.8,54.0,28.0,76.0,3,15,12,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,9,1055000,0,56.6,48.0,28.0,82.0,2,15,13,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,10,1090000,0,67.4,42.0,28.0,88.0,1,16,14,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,11,1185000,0,22.4,36.0,28.0,100.0,2,16,16,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,12,1165000,0,41.4,30.0,28.0,100.0,1,16,16,0,10,0,20000,
+kuliah,rajin_2shift,13,1200000,0,43.2,24.0,28.0,100.0,0,16,17,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,14,1235000,0,45.0,18.0,26.0,100.0,0,17,18,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,15,1020000,0,46.6,12.0,26.0,95.0,0,17,19,0,10,60000,275000,"Shift 1 (Rp60k) | Kirim Uang ke Rumah (Rp100k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+kuliah,rajin_2shift,16,1020000,0,71.6,20.0,26.0,90.0,0,17,19,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,17,1115000,0,32.1,14.0,26.0,100.0,1,17,21,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,18,1150000,0,33.7,8.0,26.0,100.0,0,18,22,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,19,1185000,0,35.3,2.0,26.0,100.0,0,18,23,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,20,1220000,750000,51.9,40.0,26.0,100.0,0,18,24,0,10,60000,25000,Shift 1 (Rp60k) | RAWAT INAP 5 Hari (Utang Rp750k)
+kuliah,rajin_2shift,21,1220000,750000,91.9,48.0,26.0,95.0,0,18,24,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,22,1220000,750000,100.0,56.0,26.0,90.0,0,18,24,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,23,1220000,750000,100.0,64.0,26.0,85.0,0,18,24,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,24,1220000,750000,100.0,72.0,26.0,80.0,0,18,24,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,25,1220000,750000,100.0,80.0,26.0,75.0,0,18,24,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,26,1315000,750000,75.5,74.0,26.0,87.0,1,19,26,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,27,1410000,750000,45.0,68.0,24.0,99.0,2,19,28,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,28,1445000,750000,55.4,62.0,24.0,99.0,1,20,29,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,29,1480000,750000,71.8,56.0,24.0,99.0,0,20,30,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,30,975000,750000,46.8,50.0,24.0,100.0,1,20,32,0,10,120000,625000,Shift 1 (Rp60k) | Shift 2 (Rp60k) | Bayar Kos (Rp600k)
+kuliah,rajin_2shift,31,1010000,750000,63.2,44.0,24.0,100.0,0,21,33,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,32,955000,750000,23.2,38.0,24.0,100.0,1,21,35,0,10,120000,175000,"Shift 1 (Rp60k) | Shift 2 (Rp60k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+kuliah,rajin_2shift,33,955000,750000,63.2,46.0,24.0,95.0,0,21,35,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,34,1050000,750000,38.2,40.0,24.0,100.0,1,22,37,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,35,1085000,750000,39.6,34.0,22.0,100.0,0,22,38,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,36,1120000,750000,40.8,28.0,22.0,100.0,0,22,39,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,37,1155000,750000,42.0,22.0,22.0,100.0,0,22,40,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,38,1190000,750000,43.2,16.0,22.0,100.0,0,23,41,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,39,1075000,750000,44.4,10.0,22.0,100.0,0,23,42,0,10,60000,175000,"Shift 1 (Rp60k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+kuliah,rajin_2shift,40,1075000,750000,69.4,18.0,22.0,95.0,0,23,42,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,41,1170000,750000,28.9,12.0,22.0,100.0,1,23,44,0,10,120000,25000,Shift 1 (Rp60k) | Shift 2 (Rp60k)
+kuliah,rajin_2shift,42,1205000,750000,30.1,6.0,22.0,100.0,0,24,45,0,10,60000,25000,Shift 1 (Rp60k)
+kuliah,rajin_2shift,43,1190000,1500000,46.3,40.0,20.0,100.0,0,25,46,0,10,110000,125000,Ujian Tingkat Dasar (Rp100k) | Shift 1 (Rp110k) | RAWAT INAP 5 Hari (Utang Rp750k)
+kuliah,rajin_2shift,44,1190000,1500000,86.3,48.0,20.0,95.0,0,25,46,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,45,1190000,1500000,100.0,56.0,20.0,90.0,0,25,46,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,46,1190000,1500000,100.0,64.0,20.0,85.0,0,25,46,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,47,1190000,1500000,100.0,72.0,20.0,80.0,0,25,46,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,48,1190000,1500000,100.0,80.0,20.0,75.0,0,25,46,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,49,1385000,1500000,74.0,74.0,20.0,87.0,1,25,48,0,10,220000,25000,Shift 1 (Rp110k) | Shift 2 (Rp110k)
+kuliah,rajin_2shift,50,1580000,1500000,42.0,68.0,20.0,99.0,2,25,50,0,10,220000,25000,Shift 1 (Rp110k) | Shift 2 (Rp110k)
+kuliah,rajin_2shift,51,1665000,1500000,52.0,62.0,20.0,99.0,1,25,51,0,10,110000,25000,Shift 1 (Rp110k)
+kuliah,rajin_2shift,52,1750000,1500000,68.0,56.0,20.0,99.0,0,26,52,0,10,110000,25000,Shift 1 (Rp110k)
+kuliah,rajin_2shift,53,1945000,1500000,42.0,50.0,20.0,100.0,1,26,54,0,10,220000,25000,Shift 1 (Rp110k) | Shift 2 (Rp110k)
+kuliah,rajin_2shift,54,2030000,1500000,58.0,44.0,20.0,100.0,0,26,55,0,10,110000,25000,Shift 1 (Rp110k)
+kuliah,rajin_2shift,55,2115000,1500000,59.0,38.0,18.0,100.0,0,26,56,0,10,110000,25000,Shift 1 (Rp110k)
+kuliah,rajin_2shift,56,2050000,1500000,59.8,32.0,18.0,100.0,0,26,57,0,10,110000,175000,"Shift 1 (Rp110k) | Sakit + Berobat Klinik (Rp150k, 1 hari)"
+kuliah,rajin_2shift,57,2050000,1500000,99.8,40.0,18.0,95.0,0,26,57,0,10,0,0,Pemulihan Sakit
+kuliah,rajin_2shift,58,2245000,1500000,58.3,34.0,18.0,100.0,1,27,59,0,10,220000,25000,Shift 1 (Rp110k) | Shift 2 (Rp110k)
+kuliah,rajin_2shift,59,2330000,1500000,59.1,28.0,18.0,100.0,0,27,60,0,10,110000,25000,Shift 1 (Rp110k)
+kuliah,rajin_2shift,60,2415000,1500000,59.9,22.0,18.0,100.0,0,27,61,0,10,110000,25000,Shift 1 (Rp110k)
+kuliah,santai,1,520000,0,100.0,81.0,30.0,2.0,0,10,1,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,2,540000,0,100.0,82.0,30.0,0.0,0,11,2,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,3,505000,0,100.0,83.0,30.0,0.0,0,11,2,0,10,0,35000,Santai/Memancing
+kuliah,santai,4,525000,0,100.0,84.0,30.0,0.0,0,11,3,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,5,545000,0,100.0,85.0,30.0,0.0,0,12,4,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,6,510000,0,100.0,86.0,30.0,0.0,0,12,4,0,10,0,35000,Santai/Memancing
+kuliah,santai,7,530000,0,100.0,87.0,28.0,0.0,0,13,5,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,8,475000,0,100.0,88.0,28.0,0.0,0,14,6,0,10,60000,115000,Shift 1 (Rp60k) | Kursus (Rp75k)
+kuliah,santai,9,440000,0,100.0,89.0,28.0,0.0,0,14,6,0,10,0,35000,Santai/Memancing
+kuliah,santai,10,460000,0,100.0,90.0,28.0,0.0,0,15,7,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,11,480000,0,100.0,91.0,28.0,0.0,0,15,8,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,12,445000,0,100.0,92.0,28.0,0.0,0,15,8,0,10,0,35000,Santai/Memancing
+kuliah,santai,13,465000,0,100.0,93.0,28.0,0.0,0,16,9,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,14,485000,0,100.0,94.0,26.0,0.0,0,17,10,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,15,350000,0,100.0,95.0,26.0,0.0,0,17,10,0,10,0,135000,Santai/Memancing | Kirim Uang ke Rumah (Rp100k)
+kuliah,santai,16,295000,0,100.0,96.0,26.0,0.0,0,18,11,0,10,60000,115000,Shift 1 (Rp60k) | Kursus (Rp75k)
+kuliah,santai,17,315000,0,100.0,97.0,26.0,0.0,0,19,12,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,18,280000,0,100.0,98.0,26.0,0.0,0,19,12,0,10,0,35000,Santai/Memancing
+kuliah,santai,19,300000,0,100.0,99.0,26.0,0.0,0,19,13,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,20,320000,0,100.0,100.0,26.0,0.0,0,20,14,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,21,285000,0,100.0,100.0,24.0,0.0,0,20,14,0,10,0,35000,Santai/Memancing
+kuliah,santai,22,305000,0,100.0,100.0,24.0,0.0,0,21,15,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,23,325000,0,100.0,100.0,24.0,0.0,0,21,16,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,24,215000,0,100.0,100.0,24.0,0.0,0,23,16,0,10,0,110000,Kursus (Rp75k)
+kuliah,santai,25,235000,0,100.0,100.0,24.0,0.0,0,24,17,0,10,60000,40000,Shift 1 (Rp60k) | Santai/Memancing
+kuliah,santai,26,205000,0,100.0,100.0,24.0,0.0,0,25,18,0,10,110000,140000,Ujian Tingkat Dasar (Rp100k) | Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,27,170000,0,100.0,100.0,24.0,0.0,0,25,18,0,10,0,35000,Santai/Memancing
+kuliah,santai,28,240000,0,100.0,100.0,22.0,0.0,0,25,19,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,29,310000,0,100.0,100.0,22.0,0.0,0,26,20,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,30,-75000,0,100.0,100.0,22.0,0.0,0,26,20,0,10,0,385000,Santai/Memancing | Pindah Kamar Bersama (Rp350k)
+kuliah,santai,31,10000,0,100.0,99.0,22.0,0.0,0,26,21,0,10,110000,25000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,32,80000,0,100.0,100.0,22.0,0.0,0,26,22,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,33,45000,0,100.0,100.0,22.0,0.0,0,26,22,0,10,0,35000,Santai/Memancing
+kuliah,santai,34,115000,0,100.0,100.0,22.0,0.0,0,27,23,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,35,185000,0,100.0,100.0,20.0,0.0,0,27,24,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,36,150000,0,100.0,100.0,20.0,0.0,0,27,24,0,10,0,35000,Santai/Memancing
+kuliah,santai,37,220000,0,100.0,100.0,20.0,0.0,0,27,25,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,38,290000,0,100.0,100.0,20.0,0.0,0,28,26,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,39,255000,0,100.0,100.0,20.0,0.0,0,28,26,0,10,0,35000,Santai/Memancing
+kuliah,santai,40,100000,0,100.0,100.0,20.0,0.0,0,29,27,0,10,110000,265000,Shift 1 (Rp110k) | Kursus (Rp75k) | Bantu Obat Ibu (Rp150k)
+kuliah,santai,41,170000,0,100.0,100.0,20.0,0.0,0,29,28,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,42,135000,0,100.0,100.0,18.0,0.0,0,29,28,0,10,0,35000,Santai/Memancing
+kuliah,santai,43,205000,0,100.0,100.0,18.0,0.0,0,29,29,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,44,275000,0,100.0,100.0,18.0,0.0,0,30,30,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,45,240000,0,100.0,100.0,18.0,0.0,0,30,30,0,10,0,35000,Santai/Memancing
+kuliah,santai,46,310000,0,100.0,100.0,18.0,0.0,0,30,31,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,47,380000,0,100.0,100.0,18.0,0.0,0,30,32,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,48,270000,0,100.0,100.0,18.0,0.0,0,31,32,0,10,0,110000,Kursus (Rp75k)
+kuliah,santai,49,340000,0,100.0,100.0,16.0,0.0,0,32,33,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,50,410000,0,100.0,100.0,16.0,0.0,0,32,34,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,51,375000,0,100.0,100.0,16.0,0.0,0,32,34,0,10,0,35000,Santai/Memancing
+kuliah,santai,52,445000,0,100.0,100.0,16.0,0.0,0,32,35,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,53,515000,0,100.0,100.0,16.0,0.0,0,33,36,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,54,480000,0,100.0,100.0,16.0,0.0,0,33,36,0,10,0,35000,Santai/Memancing
+kuliah,santai,55,550000,0,100.0,100.0,16.0,0.0,0,33,37,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,56,545000,0,100.0,100.0,14.0,0.0,0,34,38,0,10,110000,115000,Shift 1 (Rp110k) | Kursus (Rp75k)
+kuliah,santai,57,510000,0,100.0,100.0,14.0,0.0,0,34,38,0,10,0,35000,Santai/Memancing
+kuliah,santai,58,580000,0,100.0,100.0,14.0,0.0,0,34,39,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,59,650000,0,100.0,100.0,14.0,0.0,0,35,40,0,10,110000,40000,Shift 1 (Rp110k) | Santai/Memancing
+kuliah,santai,60,615000,0,100.0,100.0,14.0,0.0,0,35,40,0,10,0,35000,Santai/Memancing
