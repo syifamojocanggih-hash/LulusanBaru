@@ -2,33 +2,13 @@ using UnityEngine;
 
 namespace LulusanBaru.Core
 {
-    public class PrototypeInteractableBox : MonoBehaviour, IInteractable
-    {
-        [SerializeField] private string prompt = "Tekan [E] untuk berinteraksi";
-        [SerializeField] private string logMessage = "Interaksi placeholder berhasil.";
-
-        public string InteractionPrompt => prompt;
-        public bool CanInteract => true;
-
-        public void Configure(string newPrompt, string newLogMessage)
-        {
-            prompt = newPrompt;
-            logMessage = newLogMessage;
-        }
-
-        public void Interact(GameObject interactor)
-        {
-            Debug.Log($"[LulusanBaru] {logMessage} (oleh {interactor.name})");
-        }
-    }
-
     public class PrototypeSandboxBootstrap : MonoBehaviour
     {
         [SerializeField] private bool spawnIfNoPlayerFound = true;
 
         private void Start()
         {
-            if (!spawnIfNoPlayerFound || FindFirstObjectByType<PlayerMovementController>() != null)
+            if (!spawnIfNoPlayerFound || FindAnyObjectByType<PlayerMovementController>() != null)
             {
                 return;
             }
