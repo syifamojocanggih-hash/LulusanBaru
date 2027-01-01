@@ -203,5 +203,11 @@ namespace LulusanBaru.Economy
             if (statsManager != null) statsManager.IsInSharedRoom = sharedRoom;
             OnFinanceChanged?.Invoke(BalanceRp, DebtRp);
         }
+
+        public void RestoreRentState(bool isRentPending, int rentOverdueDays)
+        {
+            IsRentPending = isRentPending;
+            RentOverdueDays = Mathf.Max(0, rentOverdueDays);
+        }
     }
 }

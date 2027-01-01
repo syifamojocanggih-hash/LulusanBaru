@@ -328,6 +328,57 @@ namespace LulusanBaru.Stats
             _dailyChanges.Clear();
         }
 
+        public void RestoreStatsState(
+            float energy,
+            float maxEnergy,
+            float health,
+            float physique,
+            float stress,
+            int cumulativeFatigue,
+            int consecutiveWorkDays,
+            int daysWithoutExercise,
+            bool isInSharedRoom,
+            IReadOnlyList<SkillRuntimeState> savedSkills)
+        {
+            MaxEnergy = maxEnergy > 1f ? Mathf.Clamp(maxEnergy, 1f, 100f) : 100f;
+            Energy = Mathf.Clamp(energy, 0f, MaxEnergy);
+            Health = Mathf.Clamp(health, 0f, 100f);
+            Physique = Mathf.Clamp(physique, 0f, 100f);
+            Stress = Mathf.Clamp(stress, 0f, 100f);
+            CumulativeFatigue = Mathf.Max(0, cumulativeFatigue);
+            ConsecutiveWorkDays = Mathf.Max(0, consecutiveWorkDays);
+            DaysWithoutExercise = Mathf.Max(0, daysWithoutExercise);
+            IsInSharedRoom = isInSharedRoom;
+
+            _skills.Clear();
+            foreach (SkillType st in Enum.GetValues(typeof(SkillType)))
+            {
+                _skills[st] = new SkillRuntimeState { skillType = st };
+            }
+
+            if (savedSkills != null)
+            {
+                for (int i = 0; i < savedSkills.Count; i++)
+                {
+                    SkillRuntimeState src = savedSkills[i];
+                    if (src == null) continue;
+                    _skills[src.skillType] = new SkillRuntimeState
+                    {
+                        skillType = src.skillType,
+                        level = Mathf.Clamp(src.level, 0, 100),
+                        currentXp = Mathf.Max(0f, src.currentXp),
+                        passedExamTier = src.passedExamTier,
+                        daysUnused = Mathf.Max(0, src.daysUnused),
+                        dailyUsesToday = Mathf.Max(0, src.dailyUsesToday),
+                        lastFailedExamDay = src.lastFailedExamDay
+                    };
+                }
+            }
+
+            _dailyChanges.Clear();
+            OnStatsChanged?.Invoke();
+        }
+
         private SkillTierRule GetTierRule(int level)
         {
             if (config != null) return config.GetTierRule(level);
