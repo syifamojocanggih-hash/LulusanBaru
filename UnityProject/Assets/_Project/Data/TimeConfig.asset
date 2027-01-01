@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a83b0382bd7cd04795795f7bd3a5b91, type: 3}
+  m_Name: TimeConfig
+  m_EditorClassIdentifier: LulusanBaru.Runtime::LulusanBaru.TimeSystem.TimeConfigSO
+  realMinutesPerGameHour: 15
+  wakeUpHour: 6
+  startDay: 1
+  rentDueIntervalDays: 30
+  shifts:
+  - type: 1
+    startHour: 6
+    endHour: 10
+    wageMultiplier: 1
+    energyCostMultiplier: 1
+    sleepRecoveryMultiplier: 1
+  - type: 2
+    startHour: 11
+    endHour: 15
+    wageMultiplier: 1
+    energyCostMultiplier: 1.1
+    sleepRecoveryMultiplier: 1
+  - type: 3
+    startHour: 16
+    endHour: 20
+    wageMultiplier: 1.1
+    energyCostMultiplier: 1
+    sleepRecoveryMultiplier: 1
+  - type: 4
+    startHour: 21
+    endHour: 1
+    wageMultiplier: 1.25
+    energyCostMultiplier: 1
+    sleepRecoveryMultiplier: 0.6

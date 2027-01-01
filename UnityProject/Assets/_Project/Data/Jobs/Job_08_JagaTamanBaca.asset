@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff0bd0fa8639e69458b4b060b90ba849, type: 3}
+  m_Name: Job_08_JagaTamanBaca
+  m_EditorClassIdentifier: LulusanBaru.Runtime::LulusanBaru.Jobs.JobDefinitionSO
+  jobId: jaga_taman_baca
+  displayName: Jaga Taman Baca
+  workplaceName: Balai Kursus Kak Bimo
+  baseWageRp: 60000
+  baseEnergyCost: 20
+  shiftDurationHours: 4
+  mainSkill: 3
+  subSkill: 4
+  minigamePattern: 3
+  minMainSkillLevel: 0
+  minPhysique: 0
+  requiresBicycle: 0
+  requiresLaptop: 0
+  isAdvancedJob: 0

@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b30bcc7033765a74d86218c48643b7ec, type: 3}
+  m_Name: StatsBalanceConfig
+  m_EditorClassIdentifier: LulusanBaru.Runtime::LulusanBaru.Stats.StatsBalanceConfigSO
+  initialEnergy: 100
+  initialHealth: 80
+  initialPhysique: 30
+  initialStress: 10
+  baseSleepRecovery: 70
+  sharedRoomSleepRecovery: 55
+  lowHealthSleepPenalty: 15
+  midStressSleepPenalty: 15
+  highStressSleepPenalty: 30
+  fatigueSleepPenaltyPerPoint: 6
+  maxCumulativeFatigue: 5
+  consecutiveWorkStressThresholdDays: 5
+  consecutiveWorkStressGain: 6
+  physiqueDecayIntervalDays: 7
+  physiqueDecayAmount: 2
+  skillDecayGraceDays: 14
+  skillDecayIntervalDays: 7
+  examRetryCooldownDays: 7
+  tiredEnergyThreshold: 40
+  stressedXpThreshold: 60
+  tiredOrStressedXpMultiplier: 0.5
+  secondSameSkillMultiplier: 0.5
+  thirdSameSkillMultiplier: 0
+  skillTiers:
+  - minLevel: 0
+    maxLevel: 24
+    xpPerPoint: 20
+    examTargetLevel: 25
+    examFeeRp: 100000
+    allowSelfPractice: 1
+  - minLevel: 25
+    maxLevel: 49
+    xpPerPoint: 35
+    examTargetLevel: 50
+    examFeeRp: 250000
+    allowSelfPractice: 1
+  - minLevel: 50
+    maxLevel: 74
+    xpPerPoint: 60
+    examTargetLevel: 75
+    examFeeRp: 500000
+    allowSelfPractice: 0
+  - minLevel: 75
+    maxLevel: 100
+    xpPerPoint: 100
+    examTargetLevel: -1
+    examFeeRp: 0
+    allowSelfPractice: 0
