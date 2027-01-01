@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 242bfd707b5f3674686134cfae1cc9d5, type: 3}
+  m_Name: EconomyConfig
+  m_EditorClassIdentifier: LulusanBaru.Runtime::LulusanBaru.Economy.EconomyConfigSO
+  startingMoneyRp: 500000
+  mealHematCostRp: 20000
+  mealLayakCostRp: 35000
+  dailyTransportCostRp: 5000
+  rentIntervalDays: 30
+  privateRoomRentRp: 600000
+  sharedRoomRentRp: 350000
+  rentGraceDays: 7
+  clinicCostRp: 150000
+  hospitalDebtRp: 750000
+  usedBicycleCostRp: 400000
+  usedLaptopCostRp: 600000

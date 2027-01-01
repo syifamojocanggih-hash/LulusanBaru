@@ -27,9 +27,22 @@ namespace LulusanBaru.Jobs
             _shiftsWorkedToday = 0;
         }
 
+        public void RestoreDailyShiftCount(int count)
+        {
+            _shiftsWorkedToday = Mathf.Clamp(count, 0, MaxShiftsPerDay);
+        }
+
         public float GetWorkplaceReputation(string workplaceName)
         {
             return _workplaceReputations.TryGetValue(workplaceName, out float rep) ? rep : 50f;
+        }
+
+        public float AdjustWorkplaceReputation(string workplaceName, float delta)
+        {
+            if (string.IsNullOrWhiteSpace(workplaceName)) return 50f;
+            float updated = Mathf.Clamp(GetWorkplaceReputation(workplaceName) + delta, 0f, 100f);
+            _workplaceReputations[workplaceName] = updated;
+            return updated;
         }
 
         public bool CanFastCompleteJob(string jobId)

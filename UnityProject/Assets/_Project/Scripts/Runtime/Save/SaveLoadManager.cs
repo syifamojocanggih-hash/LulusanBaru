@@ -3,6 +3,7 @@ using System.IO;
 using UnityEngine;
 using LulusanBaru.CV;
 using LulusanBaru.Economy;
+using LulusanBaru.Jobs;
 using LulusanBaru.Stats;
 using LulusanBaru.TimeSystem;
 
@@ -20,13 +21,37 @@ namespace LulusanBaru.Save
         [SerializeField] private GameTimeManager timeManager;
         [SerializeField] private CharacterStatsManager statsManager;
         [SerializeField] private EconomyManager economyManager;
+        [SerializeField] private WorkShiftManager shiftManager;
         [SerializeField] private AutoCVManager cvManager;
         [SerializeField] private bool autosaveOnSleep = true;
 
         public event Action<int, bool> OnSaveCompleted; // (slot, success)
         public event Action<int, bool> OnLoadCompleted; // (slot, success)
 
-        private string SaveRootDir => Path.Combine(Application.persistentDataPath, "Saves");
+        private string _saveRootOverride;
+        private string SaveRootDir => string.IsNullOrEmpty(_saveRootOverride)
+            ? Path.Combine(Application.persistentDataPath, "Saves")
+            : _saveRootOverride;
+
+        public void SetSaveRootDirectory(string path)
+        {
+            _saveRootOverride = path;
+        }
+
+        public bool AutosaveOnSleep => autosaveOnSleep;
+
+        public void SetAutosaveOnSleep(bool enabled)
+        {
+            if (autosaveOnSleep == enabled) return;
+            autosaveOnSleep = enabled;
+            if (!isActiveAndEnabled || timeManager == null) return;
+
+            timeManager.OnSleepCompleted -= HandleSleepCompleted;
+            if (autosaveOnSleep)
+            {
+                timeManager.OnSleepCompleted += HandleSleepCompleted;
+            }
+        }
 
         private void OnEnable()
         {
@@ -60,15 +85,15 @@ namespace LulusanBaru.Save
                 return false;
             }
 
+            string targetPath = GetSlotPath(slotIndex);
+            string tempPath = targetPath + ".tmp";
             try
             {
                 Directory.CreateDirectory(SaveRootDir);
                 SaveGameData data = CaptureCurrentState(slotIndex);
                 string json = JsonUtility.ToJson(data, prettyPrint: true);
 
-                string targetPath = GetSlotPath(slotIndex);
                 string backupPath = GetBackupPath(slotIndex);
-                string tempPath = targetPath + ".tmp";
 
                 File.WriteAllText(tempPath, json);
 
@@ -84,6 +109,10 @@ namespace LulusanBaru.Save
             }
             catch (Exception ex)
             {
+                if (File.Exists(tempPath))
+                {
+                    try { File.Delete(tempPath); } catch { /* ignore cleanup error */ }
+                }
                 Debug.LogError($"[SaveLoad] Gagal menyimpan slot {slotIndex}: {ex.Message}");
                 OnSaveCompleted?.Invoke(slotIndex, false);
                 return false;
@@ -134,6 +163,8 @@ namespace LulusanBaru.Save
                 data.balanceRp = economyManager.BalanceRp;
                 data.debtRp = economyManager.DebtRp;
                 data.isInSharedRoom = economyManager.IsInSharedRoom;
+                data.isRentPending = economyManager.IsRentPending;
+                data.rentOverdueDays = economyManager.RentOverdueDays;
                 data.hasBicycle = economyManager.HasBicycle;
                 data.hasLaptop = economyManager.HasLaptop;
             }
@@ -141,15 +172,22 @@ namespace LulusanBaru.Save
             if (statsManager != null)
             {
                 data.energy = statsManager.Energy;
+                data.maxEnergy = statsManager.MaxEnergy;
                 data.health = statsManager.Health;
                 data.physique = statsManager.Physique;
                 data.stress = statsManager.Stress;
                 data.cumulativeFatigue = statsManager.CumulativeFatigue;
                 data.consecutiveWorkDays = statsManager.ConsecutiveWorkDays;
+                data.daysWithoutExercise = statsManager.DaysWithoutExercise;
                 foreach (SkillType st in Enum.GetValues(typeof(SkillType)))
                 {
                     data.skills.Add(statsManager.GetSkill(st));
                 }
+            }
+
+            if (shiftManager != null)
+            {
+                data.shiftsWorkedToday = shiftManager.ShiftsWorkedToday;
             }
 
             if (cvManager != null)
@@ -167,9 +205,30 @@ namespace LulusanBaru.Save
                 timeManager.RestoreTimeState(data.day, data.minuteOfDay, data.workedNightShift);
             }
 
+            if (statsManager != null)
+            {
+                statsManager.RestoreStatsState(
+                    data.energy,
+                    data.maxEnergy,
+                    data.health,
+                    data.physique,
+                    data.stress,
+                    data.cumulativeFatigue,
+                    data.consecutiveWorkDays,
+                    data.daysWithoutExercise,
+                    data.isInSharedRoom,
+                    data.skills);
+            }
+
             if (economyManager != null)
             {
                 economyManager.RestoreFinanceState(data.balanceRp, data.debtRp, data.isInSharedRoom, data.hasBicycle, data.hasLaptop);
+                economyManager.RestoreRentState(data.isRentPending, data.rentOverdueDays);
+            }
+
+            if (shiftManager != null)
+            {
+                shiftManager.RestoreDailyShiftCount(data.shiftsWorkedToday);
             }
 
             if (cvManager != null && data.cvProfile != null)

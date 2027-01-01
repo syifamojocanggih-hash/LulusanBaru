@@ -23,17 +23,24 @@ namespace LulusanBaru.Save
         public int balanceRp = 500000;
         public int debtRp;
         public bool isInSharedRoom;
+        public bool isRentPending;
+        public int rentOverdueDays;
         public bool hasBicycle;
         public bool hasLaptop;
 
         // Stats
         public float energy = 100f;
+        public float maxEnergy = 100f;
         public float health = 80f;
         public float physique = 30f;
         public float stress = 10f;
         public int cumulativeFatigue;
         public int consecutiveWorkDays;
+        public int daysWithoutExercise;
         public List<SkillRuntimeState> skills = new List<SkillRuntimeState>();
+
+        // Shifts
+        public int shiftsWorkedToday;
 
         // CV
         public CVProfile cvProfile = new CVProfile();
