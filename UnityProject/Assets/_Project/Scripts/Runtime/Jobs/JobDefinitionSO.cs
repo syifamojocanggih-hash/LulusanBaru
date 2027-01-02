@@ -25,9 +25,19 @@ namespace LulusanBaru.Jobs
         public SkillType subSkill = SkillType.Ketelitian;
         public MinigamePattern minigamePattern = MinigamePattern.Sortir;
 
+        [Header("Wage Range & Category (GDD 6.1 - 6.2)")]
+        [Tooltip("Jika > baseWageRp, upah diskalakan berdasarkan kinerja (contoh Desainer Lepas Rp90k-250k).")]
+        public int maxWageRp;
+        [Tooltip("Kategori shift untuk syarat kerja lanjutan & mimpi (contoh: dapur, bengkel, desain, akademik).")]
+        public string jobCategory = "";
+        public float physiqueGainPerShift;
+        public float healthDeltaPerShift;
+
         [Header("Requirements")]
         public int minMainSkillLevel;
         public int minPhysique;
+        public int minCategoryShiftsRequired;
+        public bool requiresRecommendation;
         public bool requiresBicycle;
         public bool requiresLaptop;
         public bool isAdvancedJob;
