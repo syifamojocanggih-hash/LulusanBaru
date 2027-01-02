@@ -50,6 +50,64 @@ namespace LulusanBaru.Jobs
             return _highScoreCounts.TryGetValue(jobId, out int count) && count >= FastShiftUnlockCount;
         }
 
+        public bool CanMeetAdvancedRequirements(
+            JobDefinitionSO job,
+            int completedCategoryShifts,
+            bool hasRecommendation,
+            bool hasBicycle,
+            bool hasLaptop,
+            out string blockReason)
+        {
+            if (job == null)
+            {
+                blockReason = "Data pekerjaan belum dipilih.";
+                return false;
+            }
+
+            if (statsManager != null)
+            {
+                if (statsManager.GetSkill(job.mainSkill).level < job.minMainSkillLevel)
+                {
+                    blockReason = $"Butuh {job.mainSkill} minimal {job.minMainSkillLevel}.";
+                    return false;
+                }
+                if (statsManager.Physique < job.minPhysique)
+                {
+                    blockReason = $"Butuh Fisik minimal {job.minPhysique}.";
+                    return false;
+                }
+                if (job.jobId == "tutor_les" && statsManager.GetSkill(SkillType.Komunikasi).level < 10)
+                {
+                    blockReason = "Butuh Komunikasi minimal 10 untuk Tutor Les.";
+                    return false;
+                }
+            }
+
+            if (job.requiresBicycle && !hasBicycle)
+            {
+                blockReason = "Wajib punya sepeda bekas.";
+                return false;
+            }
+            if (job.requiresLaptop && !hasLaptop)
+            {
+                blockReason = "Wajib punya laptop bekas.";
+                return false;
+            }
+            if (job.minCategoryShiftsRequired > 0 && completedCategoryShifts < job.minCategoryShiftsRequired)
+            {
+                blockReason = $"Butuh minimal {job.minCategoryShiftsRequired} shift {job.jobCategory} (saat ini {completedCategoryShifts}).";
+                return false;
+            }
+            if (job.requiresRecommendation && !hasRecommendation)
+            {
+                blockReason = "Butuh surat rekomendasi dari bos.";
+                return false;
+            }
+
+            blockReason = string.Empty;
+            return true;
+        }
+
         public bool CanStartShift(JobDefinitionSO job, out string blockReason)
         {
             if (job == null)
@@ -118,11 +176,22 @@ namespace LulusanBaru.Jobs
                 {
                     statsManager.ModifyStress(12f, "Shift kedua di hari yang sama");
                 }
+                if (job.physiqueGainPerShift > 0f)
+                {
+                    statsManager.ModifyPhysique(job.physiqueGainPerShift, $"Kerja lapangan {job.displayName}");
+                }
+                if (Mathf.Abs(job.healthDeltaPerShift) > 0.001f)
+                {
+                    statsManager.ModifyHealth(job.healthDeltaPerShift, $"Efek kerja {job.displayName}");
+                }
             }
 
-            // Upah + bonus kinerja (GDD 4.1) & pengali shift (GDD 3)
+            // Upah (range untuk proyek lepas seperti Desainer Lepas Rp90k-250k) + bonus kinerja & pengali shift
+            float basePay = job.maxWageRp > job.baseWageRp
+                ? Mathf.Lerp(job.baseWageRp, job.maxWageRp, Mathf.Clamp01(perf / 100f))
+                : job.baseWageRp;
             float perfWageMult = perf >= 80f ? 1.15f : 1.0f;
-            int wageEarned = Mathf.RoundToInt(job.baseWageRp * shiftDef.wageMultiplier * perfWageMult);
+            int wageEarned = Mathf.RoundToInt(basePay * shiftDef.wageMultiplier * perfWageMult);
 
             int repDelta = perf >= 80f ? 3 : (perf >= 50f ? 1 : -2);
             float curRep = GetWorkplaceReputation(job.workplaceName);

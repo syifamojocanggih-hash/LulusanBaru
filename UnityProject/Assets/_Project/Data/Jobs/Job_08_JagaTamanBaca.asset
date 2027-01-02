@@ -21,8 +21,14 @@ MonoBehaviour:
   mainSkill: 3
   subSkill: 4
   minigamePattern: 3
+  maxWageRp: 0
+  jobCategory: akademik
+  physiqueGainPerShift: 0
+  healthDeltaPerShift: 0
   minMainSkillLevel: 0
   minPhysique: 0
+  minCategoryShiftsRequired: 0
+  requiresRecommendation: 0
   requiresBicycle: 0
   requiresLaptop: 0
   isAdvancedJob: 0

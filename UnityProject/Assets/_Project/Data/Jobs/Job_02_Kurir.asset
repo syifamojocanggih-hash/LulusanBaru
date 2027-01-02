@@ -21,8 +21,14 @@ MonoBehaviour:
   mainSkill: 5
   subSkill: 4
   minigamePattern: 2
+  maxWageRp: 0
+  jobCategory: kurir
+  physiqueGainPerShift: 1
+  healthDeltaPerShift: 0
   minMainSkillLevel: 0
   minPhysique: 0
+  minCategoryShiftsRequired: 0
+  requiresRecommendation: 0
   requiresBicycle: 1
   requiresLaptop: 0
   isAdvancedJob: 0

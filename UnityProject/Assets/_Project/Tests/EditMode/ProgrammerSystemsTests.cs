@@ -4,11 +4,14 @@ using System.IO;
 using NUnit.Framework;
 using UnityEngine;
 using LulusanBaru.CV;
+using LulusanBaru.Dreams;
 using LulusanBaru.Economy;
 using LulusanBaru.Jobs;
+using LulusanBaru.NPC;
 using LulusanBaru.Save;
 using LulusanBaru.Stats;
 using LulusanBaru.TimeSystem;
+using LulusanBaru.UI;
 
 namespace LulusanBaru.Tests
 {
@@ -268,6 +271,128 @@ namespace LulusanBaru.Tests
             _agenda.EvaluateAtTime(2, 14, 0);
             Assert.IsTrue(missed);
             Assert.AreEqual(47f, _shifts.GetWorkplaceReputation("Warung Bu Tini"), 0.01f);
+        }
+
+        [Test]
+        public void Minigames_SequenceRouteAndResponseScoreProperly()
+        {
+            var seq = _root.AddComponent<SequenceMinigameController>();
+            float seqFinal = -1f;
+            seq.OnMinigameFinished += s => seqFinal = s;
+            seq.StartWithTasks(new List<SequenceOrderTask> { new SequenceOrderTask("Test", false, "A", "B") });
+            Assert.IsFalse(seq.SubmitStep("B"));
+            Assert.IsTrue(seq.SubmitStep("A"));
+            Assert.IsTrue(seq.SubmitStep("B"));
+            Assert.Greater(seqFinal, 60f);
+
+            var route = _root.AddComponent<RouteAndLoadMinigameController>();
+            route.StartJob("kurir");
+            Assert.IsTrue(route.TryLoadItem(0));
+            Assert.IsTrue(route.DeliverToZone("Gang Utama"));
+
+            var resp = _root.AddComponent<ResponseChoiceMinigameController>();
+            float respFinal = -1f;
+            resp.OnMinigameFinished += s => respFinal = s;
+            resp.StartWithPrompts(ResponseChoiceMinigameController.BuildDefaultShopPrompts());
+            for (int i = 0; i < 4; i++) resp.SubmitChoice(0);
+            Assert.GreaterOrEqual(respFinal, 95f);
+        }
+
+        [Test]
+        public void WorkShiftManager_AdvancedRequirementsAndFreelanceWageRange()
+        {
+            JobDefinitionSO designer = ScriptableObject.CreateInstance<JobDefinitionSO>();
+            designer.jobId = "desainer_lepas";
+            designer.displayName = "Desainer Lepas";
+            designer.workplaceName = "Studio Percetakan";
+            designer.baseWageRp = 90000;
+            designer.maxWageRp = 250000;
+            designer.mainSkill = SkillType.DesainKomputer;
+            designer.minMainSkillLevel = 35;
+            designer.requiresLaptop = true;
+            designer.isAdvancedJob = true;
+
+            Assert.IsFalse(_shifts.CanMeetAdvancedRequirements(designer, 0, false, false, false, out _));
+
+            _stats.RestoreStatsState(100f, 100f, 90f, 40f, 10f, 0, 0, 0, false,
+                new List<SkillRuntimeState> { new SkillRuntimeState { skillType = SkillType.DesainKomputer, level = 40, passedExamTier = 25 } });
+            Assert.IsFalse(_shifts.CanMeetAdvancedRequirements(designer, 0, false, false, false, out _)); // missing laptop
+            Assert.IsTrue(_shifts.CanMeetAdvancedRequirements(designer, 0, false, false, true, out _));
+
+            ShiftOutcome outcome = _shifts.CompleteShift(designer, 95f);
+            Assert.Greater(outcome.wageEarnedRp, 180000);
+            UnityEngine.Object.DestroyImmediate(designer);
+        }
+
+        [Test]
+        public void DreamsEndingsAndFreeMode_BusinessStagesAndEndingOrder()
+        {
+            var dreams = _root.AddComponent<DreamAndEndingManager>();
+            dreams.ConfigureDependencies(_time, _stats, _economy, _cv);
+            dreams.SetActiveDream(DreamType.KuliahMandiri);
+
+            _stats.RestoreStatsState(100f, 100f, 80f, 40f, 10f, 0, 0, 0, false,
+                new List<SkillRuntimeState>
+                {
+                    new SkillRuntimeState { skillType = SkillType.Akademik, level = 40, passedExamTier = 25 },
+                    new SkillRuntimeState { skillType = SkillType.Memasak, level = 35, passedExamTier = 25 }
+                });
+            _economy.AddIncome(10, 500000, "Test", "Tabungan kuliah"); // total 1.000.000
+            Assert.IsTrue(dreams.SubmitCollegeEntranceTest(75f));
+
+            var eval30 = dreams.EvaluateMilestone(30, 50);
+            Assert.AreEqual(100f, eval30.dreamProgress.overallPercent, 0.01f);
+
+            var ending = dreams.ResolveEnding(50, 50f, 65f);
+            Assert.AreEqual(EndingType.MimpiTercapai, ending.endingType);
+            Assert.IsTrue(ending.freeModeUnlocked);
+            Assert.IsTrue(dreams.EnterFreeMode());
+            Assert.IsTrue(dreams.IsFreeModeActive);
+
+            // Business stage 1 upgrade check (Warung 30% of 900k = 270k, skill 25)
+            Assert.IsTrue(dreams.TryUpgradeBusinessStage(BusinessType.Warung, out _));
+            Assert.AreEqual(1, dreams.GetBusinessStage(BusinessType.Warung));
+            Assert.AreEqual(270000, dreams.GetBusinessPaidRp(BusinessType.Warung));
+        }
+
+        [Test]
+        public void NpcAndEvents_EightNpcsTenEventsAnd14DayCooldown()
+        {
+            var npcs = _root.AddComponent<NpcRelationManager>();
+            npcs.InitializeDefaultNpcs();
+            Assert.AreEqual(8, npcs.GetAllNpcs().Count);
+            Assert.IsTrue(npcs.TalkDaily("bu_tini", 1));
+            Assert.IsFalse(npcs.TalkDaily("bu_tini", 1));
+            Assert.AreEqual(27, npcs.GetRelation("bu_tini"));
+
+            var events = _root.AddComponent<StoryEventManager>();
+            events.ConfigureDependencies(_time, _stats, _economy, _shifts, npcs);
+            Assert.AreEqual(10, events.AllEvents.Count);
+            Assert.AreEqual(StoryChapter.Ujian, StoryEventManager.GetChapterForDay(40));
+
+            StoryEventDefinition jonoEvent = events.GetEventById("jono_pinjam_100k");
+            Assert.IsTrue(events.CanTriggerEvent(jonoEvent, 5, 10f));
+            _time.RestoreTimeState(5, 8 * 60, false);
+            Assert.IsTrue(events.ApplyChoice(jonoEvent, 0, out _)); // loan 100k
+            Assert.AreEqual(400000, _economy.BalanceRp);
+            Assert.IsFalse(events.CanTriggerEvent(jonoEvent, 12, 10f));
+            Assert.IsTrue(events.CanTriggerEvent(jonoEvent, 19, 10f));
+        }
+
+        [Test]
+        public void GameSettingsManager_PauseAndTextScaleClamp()
+        {
+            var settings = _root.AddComponent<GameSettingsManager>();
+            var dish = _root.AddComponent<DishwashingMinigameController>();
+            settings.ConfigureDependencies(_time, dish, null, null, null);
+
+            settings.SetPaused(true);
+            Assert.IsTrue(_time.IsPaused);
+            settings.SetTextScale(9f);
+            Assert.AreEqual(1.40f, settings.Settings.textScale, 0.001f);
+            settings.SetRelaxedMinigameTimer(true);
+            Assert.IsTrue(settings.Settings.relaxedMinigameTimer);
+            settings.SetPaused(false);
         }
 
         private static void SetField(object target, string fieldName, object value)
