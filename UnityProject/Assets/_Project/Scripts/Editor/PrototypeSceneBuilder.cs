@@ -6,11 +6,14 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using LulusanBaru.Core;
 using LulusanBaru.CV;
+using LulusanBaru.Dreams;
 using LulusanBaru.Economy;
 using LulusanBaru.Jobs;
+using LulusanBaru.NPC;
 using LulusanBaru.Save;
 using LulusanBaru.Stats;
 using LulusanBaru.TimeSystem;
+using LulusanBaru.UI;
 using LulusanBaru.World;
 
 namespace LulusanBaru.Editor
@@ -32,7 +35,7 @@ namespace LulusanBaru.Editor
             StatsBalanceConfigSO statsConfig = GetOrCreateAsset<StatsBalanceConfigSO>($"{DataRoot}/StatsBalanceConfig.asset");
             EconomyConfigSO economyConfig = GetOrCreateAsset<EconomyConfigSO>($"{DataRoot}/EconomyConfig.asset");
 
-            List<JobDefinitionSO> entryJobs = CreateEntryJobAssets();
+            List<JobDefinitionSO> allJobs = CreateAllJobAssets();
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
 
@@ -79,6 +82,9 @@ namespace LulusanBaru.Editor
             EconomyManager econMgr = managers.AddComponent<EconomyManager>();
             WorkShiftManager shiftMgr = managers.AddComponent<WorkShiftManager>();
             DishwashingMinigameController dishMinigame = managers.AddComponent<DishwashingMinigameController>();
+            SequenceMinigameController seqMinigame = managers.AddComponent<SequenceMinigameController>();
+            RouteAndLoadMinigameController routeMinigame = managers.AddComponent<RouteAndLoadMinigameController>();
+            ResponseChoiceMinigameController respMinigame = managers.AddComponent<ResponseChoiceMinigameController>();
             SideJobManager sideJobMgr = managers.AddComponent<SideJobManager>();
             AutoCVManager cvMgr = managers.AddComponent<AutoCVManager>();
             JobApplicationManager appMgr = managers.AddComponent<JobApplicationManager>();
@@ -86,6 +92,10 @@ namespace LulusanBaru.Editor
             SaveLoadManager saveMgr = managers.AddComponent<SaveLoadManager>();
             CourseAndExamManager courseMgr = managers.AddComponent<CourseAndExamManager>();
             AgendaManager agendaMgr = managers.AddComponent<AgendaManager>();
+            DreamAndEndingManager dreamMgr = managers.AddComponent<DreamAndEndingManager>();
+            NpcRelationManager npcMgr = managers.AddComponent<NpcRelationManager>();
+            StoryEventManager eventMgr = managers.AddComponent<StoryEventManager>();
+            GameSettingsManager settingsMgr = managers.AddComponent<GameSettingsManager>();
             GameLoopCoordinator coordinator = managers.AddComponent<GameLoopCoordinator>();
             PrototypePlaytestHUD hud = managers.AddComponent<PrototypePlaytestHUD>();
 
@@ -114,7 +124,7 @@ namespace LulusanBaru.Editor
             SetRef(phoneCtrl, "timeManager", timeMgr);
             SetRef(phoneCtrl, "cvManager", cvMgr);
             SetRef(phoneCtrl, "economyManager", econMgr);
-            SetObjectList(phoneCtrl, "listedJobs", entryJobs);
+            SetObjectList(phoneCtrl, "listedJobs", allJobs);
 
             SetRef(saveMgr, "timeManager", timeMgr);
             SetRef(saveMgr, "statsManager", statsMgr);
@@ -132,6 +142,23 @@ namespace LulusanBaru.Editor
             SetRef(agendaMgr, "sideJobManager", sideJobMgr);
             SetRef(agendaMgr, "shiftManager", shiftMgr);
 
+            SetRef(dreamMgr, "timeManager", timeMgr);
+            SetRef(dreamMgr, "statsManager", statsMgr);
+            SetRef(dreamMgr, "economyManager", econMgr);
+            SetRef(dreamMgr, "cvManager", cvMgr);
+
+            SetRef(eventMgr, "timeManager", timeMgr);
+            SetRef(eventMgr, "statsManager", statsMgr);
+            SetRef(eventMgr, "economyManager", econMgr);
+            SetRef(eventMgr, "shiftManager", shiftMgr);
+            SetRef(eventMgr, "npcManager", npcMgr);
+
+            SetRef(settingsMgr, "timeManager", timeMgr);
+            SetRef(settingsMgr, "dishwashingMinigame", dishMinigame);
+            SetRef(settingsMgr, "sequenceMinigame", seqMinigame);
+            SetRef(settingsMgr, "routeMinigame", routeMinigame);
+            SetRef(settingsMgr, "responseMinigame", respMinigame);
+
             SetRef(coordinator, "timeManager", timeMgr);
             SetRef(coordinator, "statsManager", statsMgr);
             SetRef(coordinator, "economyManager", econMgr);
@@ -144,9 +171,9 @@ namespace LulusanBaru.Editor
             SetRef(coordinator, "saveLoadManager", saveMgr);
             SetRef(coordinator, "courseManager", courseMgr);
             SetRef(coordinator, "agendaManager", agendaMgr);
-            if (entryJobs.Count > 0)
+            if (allJobs.Count > 0)
             {
-                SetRef(coordinator, "defaultDishwashingJob", entryJobs[0]);
+                SetRef(coordinator, "defaultDishwashingJob", allJobs[0]);
             }
 
             SetRef(hud, "coordinator", coordinator);
@@ -181,18 +208,29 @@ namespace LulusanBaru.Editor
             BuildAll();
         }
 
-        private static List<JobDefinitionSO> CreateEntryJobAssets()
+        private static List<JobDefinitionSO> CreateAllJobAssets()
         {
             var defs = new[]
             {
-                ("Job_01_CuciPiring", "cuci_piring", "Cuci Piring", "Warung Makan Bu Tini", 70000, 30f, SkillType.Memasak, SkillType.Ketelitian, MinigamePattern.Sortir, 0, 0, false, false),
-                ("Job_02_Kurir", "kurir", "Kurir", "Pangkalan Kurir Jono", 85000, 40f, SkillType.Ketelitian, SkillType.Komunikasi, MinigamePattern.RuteDanBeban, 0, 0, true, false),
-                ("Job_03_KuliAngkut", "kuli_angkut", "Kuli Angkut Pasar", "Pasar Koh Aan", 95000, 50f, SkillType.Ketelitian, SkillType.Komunikasi, MinigamePattern.RuteDanBeban, 0, 35, false, false),
-                ("Job_04_PenjagaToko", "penjaga_toko", "Penjaga Toko", "Minimarket", 65000, 25f, SkillType.Komunikasi, SkillType.Ketelitian, MinigamePattern.Sortir, 0, 0, false, false),
-                ("Job_05_SebarBrosur", "sebar_brosur", "Sebar Brosur", "Pangkalan Kurir Jono", 60000, 30f, SkillType.Komunikasi, SkillType.Ketelitian, MinigamePattern.RuteDanBeban, 0, 0, false, false),
-                ("Job_06_BantuBengkel", "bantu_bengkel", "Bantu Bengkel", "Bengkel Pak Darto", 65000, 35f, SkillType.Mekanik, SkillType.Ketelitian, MinigamePattern.Urutan, 0, 0, false, false),
-                ("Job_07_JagaFotokopi", "jaga_fotokopi", "Jaga Fotokopi", "Percetakan Mbak Sekar", 65000, 25f, SkillType.DesainKomputer, SkillType.Ketelitian, MinigamePattern.Sortir, 0, 0, false, false),
-                ("Job_08_JagaTamanBaca", "jaga_taman_baca", "Jaga Taman Baca", "Balai Kursus Kak Bimo", 60000, 20f, SkillType.Akademik, SkillType.Komunikasi, MinigamePattern.PilihRespons, 0, 0, false, false)
+                // 8 Kerja Awal (GDD 6.1)
+                ("Job_01_CuciPiring", "cuci_piring", "Cuci Piring", "Warung Makan Bu Tini", 70000, 0, 30f, SkillType.Memasak, SkillType.Ketelitian, MinigamePattern.Sortir, "dapur", 0f, 0f, 0, 0, 0, false, false, false, false),
+                ("Job_02_Kurir", "kurir", "Kurir", "Pangkalan Kurir Jono", 85000, 0, 40f, SkillType.Ketelitian, SkillType.Komunikasi, MinigamePattern.RuteDanBeban, "kurir", 1f, 0f, 0, 0, 0, false, true, false, false),
+                ("Job_03_KuliAngkut", "kuli_angkut", "Kuli Angkut Pasar", "Pasar Koh Aan", 95000, 0, 50f, SkillType.Ketelitian, SkillType.Komunikasi, MinigamePattern.RuteDanBeban, "pasar", 2f, -1f, 0, 35, 0, false, false, false, false),
+                ("Job_04_PenjagaToko", "penjaga_toko", "Penjaga Toko", "Minimarket", 65000, 0, 25f, SkillType.Komunikasi, SkillType.Ketelitian, MinigamePattern.Sortir, "toko", 0f, 0f, 0, 0, 0, false, false, false, false),
+                ("Job_05_SebarBrosur", "sebar_brosur", "Sebar Brosur", "Pangkalan Kurir Jono", 60000, 0, 30f, SkillType.Komunikasi, SkillType.Ketelitian, MinigamePattern.RuteDanBeban, "brosur", 0f, 0f, 0, 0, 0, false, false, false, false),
+                ("Job_06_BantuBengkel", "bantu_bengkel", "Bantu Bengkel", "Bengkel Pak Darto", 65000, 0, 35f, SkillType.Mekanik, SkillType.Ketelitian, MinigamePattern.Urutan, "bengkel", 0f, 0f, 0, 0, 0, false, false, false, false),
+                ("Job_07_JagaFotokopi", "jaga_fotokopi", "Jaga Fotokopi", "Percetakan Mbak Sekar", 65000, 0, 25f, SkillType.DesainKomputer, SkillType.Ketelitian, MinigamePattern.Sortir, "desain", 0f, 0f, 0, 0, 0, false, false, false, false),
+                ("Job_08_JagaTamanBaca", "jaga_taman_baca", "Jaga Taman Baca", "Balai Kursus Kak Bimo", 60000, 0, 20f, SkillType.Akademik, SkillType.Komunikasi, MinigamePattern.PilihRespons, "akademik", 0f, 0f, 0, 0, 0, false, false, false, false),
+
+                // 8 Kerja Lanjutan (GDD 6.2)
+                ("Job_09_AsistenDapur", "asisten_dapur", "Asisten Dapur", "Warung Makan Bu Tini", 100000, 0, 35f, SkillType.Memasak, SkillType.Ketelitian, MinigamePattern.Urutan, "dapur", 0f, 0f, 25, 0, 10, false, false, false, true),
+                ("Job_10_JuruMasak", "juru_masak", "Juru Masak", "Warung Makan Bu Tini", 150000, 0, 40f, SkillType.Memasak, SkillType.Ketelitian, MinigamePattern.Urutan, "dapur", 0f, 0f, 40, 0, 0, true, false, false, true),
+                ("Job_11_PembantuMontir", "pembantu_montir", "Pembantu Montir", "Bengkel Pak Darto", 100000, 0, 35f, SkillType.Mekanik, SkillType.Ketelitian, MinigamePattern.Urutan, "bengkel", 0f, 0f, 25, 0, 0, false, false, false, true),
+                ("Job_12_Montir", "montir", "Montir", "Bengkel Pak Darto", 150000, 0, 40f, SkillType.Mekanik, SkillType.Ketelitian, MinigamePattern.Urutan, "bengkel", 0f, 0f, 40, 0, 20, false, false, false, true),
+                ("Job_13_OperatorPercetakan", "operator_percetakan", "Operator Percetakan", "Percetakan Mbak Sekar", 100000, 0, 30f, SkillType.DesainKomputer, SkillType.Ketelitian, MinigamePattern.Sortir, "desain", 0f, 0f, 25, 0, 0, false, false, false, true),
+                ("Job_14_DesainerLepas", "desainer_lepas", "Desainer Lepas", "Studio Percetakan", 90000, 250000, 30f, SkillType.DesainKomputer, SkillType.Komunikasi, MinigamePattern.PilihRespons, "desain", 0f, 0f, 35, 0, 0, false, false, true, true),
+                ("Job_15_StafAdmin", "staf_admin", "Staf Admin", "Kantor Pasar", 110000, 0, 28f, SkillType.Akademik, SkillType.Ketelitian, MinigamePattern.Sortir, "akademik", 0f, 0f, 25, 0, 0, false, false, false, true),
+                ("Job_16_TutorLes", "tutor_les", "Tutor Les", "Balai Kursus Kak Bimo", 130000, 0, 28f, SkillType.Akademik, SkillType.Komunikasi, MinigamePattern.PilihRespons, "akademik", 0f, 0f, 40, 0, 0, false, false, false, true)
             };
 
             var list = new List<JobDefinitionSO>(defs.Length);
@@ -204,16 +242,22 @@ namespace LulusanBaru.Editor
                 job.displayName = d.Item3;
                 job.workplaceName = d.Item4;
                 job.baseWageRp = d.Item5;
-                job.baseEnergyCost = d.Item6;
+                job.maxWageRp = d.Item6;
+                job.baseEnergyCost = d.Item7;
                 job.shiftDurationHours = 4f;
-                job.mainSkill = d.Item7;
-                job.subSkill = d.Item8;
-                job.minigamePattern = d.Item9;
-                job.minMainSkillLevel = d.Item10;
-                job.minPhysique = d.Item11;
-                job.requiresBicycle = d.Item12;
-                job.requiresLaptop = d.Item13;
-                job.isAdvancedJob = false;
+                job.mainSkill = d.Item8;
+                job.subSkill = d.Item9;
+                job.minigamePattern = d.Item10;
+                job.jobCategory = d.Item11;
+                job.physiqueGainPerShift = d.Item12;
+                job.healthDeltaPerShift = d.Item13;
+                job.minMainSkillLevel = d.Item14;
+                job.minPhysique = d.Item15;
+                job.minCategoryShiftsRequired = d.Item16;
+                job.requiresRecommendation = d.Item17;
+                job.requiresBicycle = d.Item18;
+                job.requiresLaptop = d.Item19;
+                job.isAdvancedJob = d.Item20;
                 EditorUtility.SetDirty(job);
                 list.Add(job);
             }

@@ -21,8 +21,14 @@ MonoBehaviour:
   mainSkill: 5
   subSkill: 4
   minigamePattern: 2
+  maxWageRp: 0
+  jobCategory: pasar
+  physiqueGainPerShift: 2
+  healthDeltaPerShift: -1
   minMainSkillLevel: 0
   minPhysique: 35
+  minCategoryShiftsRequired: 0
+  requiresRecommendation: 0
   requiresBicycle: 0
   requiresLaptop: 0
   isAdvancedJob: 0
